@@ -1,6 +1,6 @@
 {
   "version": "4.0",
-  "updated": "2026-12-30T01:26:24.161613+00:00",
+  "updated": "2026-12-30T07:38:39.981085+00:00",
   "summary": {
     "total": 45,
     "green": 0,
@@ -467,22 +467,6 @@
       "binance_tr_confirmed": false
     },
     {
-      "title": "Blockchains With Potential Airdrops - CryptoRank",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZUtGUTFnZTk5cEg0emltQW9wTWtkclNvTGN2a3gzX2oyeHBaY2xxc3lwZGZJdXI0cGgtZEkxMzVHRmNPb0YtSldlTlF6bWxyTFBpeW5qOEdRYkk1VUdrYVVfX3NEZm0zaGVVNUx2WGY4YURodHJYckRFckdZaFdiU01R?oc=5",
-      "source": "news.google.com",
-      "published": "2024-05-08T07:00:00+00:00",
-      "description": "Blockchains With Potential Airdrops CryptoRank",
-      "category": "red",
-      "category_tr": "Uygun degil",
-      "reasons": [
-        "Haber 60 gunden eski; kampanya durumu bilinmiyor"
-      ],
-      "status": "Dogrulanmamis haber",
-      "verified": false,
-      "free_confirmed": false,
-      "binance_tr_confirmed": false
-    },
-    {
       "title": "Join the OMNI Airdrop Simply By Growing Your CRO Holdings - Crypto.com",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBQNUVWd1FMMWY0TmgzUVBaSEFvTXljck9CenZsOVlyVFEybk9ndEVidHNpZXBIYl93ak85TldSSVN2NVItSU0yRXFXV2tMNUVLSVNQT0JoakIyczJFNlIw?oc=5",
       "source": "news.google.com",
@@ -520,6 +504,22 @@
       "source": "news.google.com",
       "published": "2024-03-21T07:00:00+00:00",
       "description": "💵 $85.000 Airdrop Binance Web3 Wallet 🚀 Binance",
+      "category": "red",
+      "category_tr": "Uygun degil",
+      "reasons": [
+        "Haber 60 gunden eski; kampanya durumu bilinmiyor"
+      ],
+      "status": "Dogrulanmamis haber",
+      "verified": false,
+      "free_confirmed": false,
+      "binance_tr_confirmed": false
+    },
+    {
+      "title": "Saga Network Launches Game Publishing Arm Amid Airdrop Campaign - Decrypt",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUE9odE5RVmlHVE8xLVd4d2FDb3ZJb2VnXy1uQ1VLMVZvU0V4Smt1X0Y3a3FPcnhucVVBRzF2Tm1jS1VzQkl3X3F6a3NZTFh1YU9KcC0wd2NlRXg3MlNaWDlTbFVhZ2dpTm1EdGMtOXZtUEM2WUFxbEVnZ3dpYTlJaA?oc=5",
+      "source": "news.google.com",
+      "published": "2024-03-19T07:00:00+00:00",
+      "description": "Saga Network Launches Game Publishing Arm Amid Airdrop Campaign Decrypt",
       "category": "red",
       "category_tr": "Uygun degil",
       "reasons": [
