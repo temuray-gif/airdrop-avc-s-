@@ -1,11 +1,12 @@
 {
-  "version": "3.0",
-  "updated": "2026-12-30T00:53:48.314164+00:00",
+  "version": "4.0",
+  "updated": "2026-12-30T01:26:24.161613+00:00",
   "summary": {
-    "total": 47,
+    "total": 45,
     "green": 0,
-    "yellow": 46,
-    "red": 1
+    "yellow": 1,
+    "red": 36,
+    "guide": 8
   },
   "items": [
     {
@@ -14,12 +15,11 @@
       "source": "news.google.com",
       "published": "2026-12-07T08:00:00+00:00",
       "description": "Crypto Airdrops: Top Upcoming Airdrops & How to Claim CoinDCX",
-      "category": "yellow",
-      "category_tr": "Incelenmeli",
+      "category": "guide",
+      "category_tr": "Genel rehber",
       "reasons": [
-        "Ucretsiz katilim kosullari dogrulanmadi",
-        "Kampanya tarihi ve Turkiye uygunlugu kontrol edilmeli",
-        "Binance TR listeleme ve yatirma agi kontrol edilmeli"
+        "Genel rehber: tek bir kampanya degil",
+        "Projeleri ayri ayri incele"
       ],
       "status": "Dogrulanmamis haber",
       "verified": false,
@@ -32,30 +32,11 @@
       "source": "news.google.com",
       "published": "2026-12-01T08:00:00+00:00",
       "description": "🚀 Best Crypto Airdrops December 2026 Bitcoin Foundation",
-      "category": "yellow",
-      "category_tr": "Incelenmeli",
+      "category": "guide",
+      "category_tr": "Genel rehber",
       "reasons": [
-        "Ucretsiz katilim kosullari dogrulanmadi",
-        "Kampanya tarihi ve Turkiye uygunlugu kontrol edilmeli",
-        "Binance TR listeleme ve yatirma agi kontrol edilmeli"
-      ],
-      "status": "Dogrulanmamis haber",
-      "verified": false,
-      "free_confirmed": false,
-      "binance_tr_confirmed": false
-    },
-    {
-      "title": "🚀 Best upcoming Crypto Airdrops December 2026 - Bitcoin Foundation",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcGpzSXZVRTZVa0p5R05NOUdraGNOUWxfazl5cHFKUlRLck14c2pPYzlXUEFtTXd5cEN0UzBYQk9QT3YwX2NxQjBySV8wYlBWZEVWMkgzUHk5dmpYQXBxNl9IZUlqTy0xZkd2OTJzNjNOWWg0UERtVHJGdmR0bGxrcHZSTHpRNVNZMzgxVjREdEJsdkgtaWQyLVFPMVI1NXRiSlNqRWphaw?oc=5",
-      "source": "news.google.com",
-      "published": "2026-12-01T08:00:00+00:00",
-      "description": "🚀 Best upcoming Crypto Airdrops December 2026 Bitcoin Foundation",
-      "category": "yellow",
-      "category_tr": "Incelenmeli",
-      "reasons": [
-        "Ucretsiz katilim kosullari dogrulanmadi",
-        "Kampanya tarihi ve Turkiye uygunlugu kontrol edilmeli",
-        "Binance TR listeleme ve yatirma agi kontrol edilmeli"
+        "Genel rehber: tek bir kampanya degil",
+        "Projeleri ayri ayri incele"
       ],
       "status": "Dogrulanmamis haber",
       "verified": false,
@@ -68,12 +49,11 @@
       "source": "news.google.com",
       "published": "2026-11-29T08:00:00+00:00",
       "description": "Big Upcoming Solana Airdrops in 2026 & How to Claim Them Cryptonews",
-      "category": "yellow",
-      "category_tr": "Incelenmeli",
+      "category": "guide",
+      "category_tr": "Genel rehber",
       "reasons": [
-        "Ucretsiz katilim kosullari dogrulanmadi",
-        "Kampanya tarihi ve Turkiye uygunlugu kontrol edilmeli",
-        "Binance TR listeleme ve yatirma agi kontrol edilmeli"
+        "Genel rehber: tek bir kampanya degil",
+        "Projeleri ayri ayri incele"
       ],
       "status": "Dogrulanmamis haber",
       "verified": false,
@@ -89,9 +69,9 @@
       "category": "yellow",
       "category_tr": "Incelenmeli",
       "reasons": [
-        "Ucretsiz katilim kosullari dogrulanmadi",
-        "Kampanya tarihi ve Turkiye uygunlugu kontrol edilmeli",
-        "Binance TR listeleme ve yatirma agi kontrol edilmeli"
+        "Ucretsiz katilim dogrulanmadi",
+        "Turkiye uygunlugu kontrol edilmeli",
+        "Binance TR destegi ve yatirma agi kontrol edilmeli"
       ],
       "status": "Dogrulanmamis haber",
       "verified": false,
@@ -104,12 +84,10 @@
       "source": "news.google.com",
       "published": "2026-10-01T07:00:00+00:00",
       "description": "Extension to the USD1 Airdrop Campaign (2026-10-02) | Binance announcement,Binance news Binance",
-      "category": "yellow",
-      "category_tr": "Incelenmeli",
+      "category": "red",
+      "category_tr": "Uygun degil",
       "reasons": [
-        "Ucretsiz katilim kosullari dogrulanmadi",
-        "Kampanya tarihi ve Turkiye uygunlugu kontrol edilmeli",
-        "Binance TR listeleme ve yatirma agi kontrol edilmeli"
+        "Haber 60 gunden eski; kampanya durumu bilinmiyor"
       ],
       "status": "Dogrulanmamis haber",
       "verified": false,
@@ -122,12 +100,10 @@
       "source": "news.google.com",
       "published": "2026-09-24T13:31:20+00:00",
       "description": "Upcoming Crypto Airdrops in 2026 CryptoRank",
-      "category": "yellow",
-      "category_tr": "Incelenmeli",
+      "category": "red",
+      "category_tr": "Uygun degil",
       "reasons": [
-        "Ucretsiz katilim kosullari dogrulanmadi",
-        "Kampanya tarihi ve Turkiye uygunlugu kontrol edilmeli",
-        "Binance TR listeleme ve yatirma agi kontrol edilmeli"
+        "Haber 60 gunden eski; kampanya durumu bilinmiyor"
       ],
       "status": "Dogrulanmamis haber",
       "verified": false,
@@ -143,7 +119,7 @@
       "category": "red",
       "category_tr": "Uygun degil",
       "reasons": [
-        "Para yatirma, staking veya riskli islem sarti olabilir"
+        "Metinde sermaye veya riskli islem ifadesi bulundu; resmi kosullari kontrol et"
       ],
       "status": "Dogrulanmamis haber",
       "verified": false,
@@ -156,12 +132,10 @@
       "source": "news.google.com",
       "published": "2026-09-02T07:00:00+00:00",
       "description": "Extension to the USD1 Airdrop Campaign (2026-09-04) Binance",
-      "category": "yellow",
-      "category_tr": "Incelenmeli",
+      "category": "red",
+      "category_tr": "Uygun degil",
       "reasons": [
-        "Ucretsiz katilim kosullari dogrulanmadi",
-        "Kampanya tarihi ve Turkiye uygunlugu kontrol edilmeli",
-        "Binance TR listeleme ve yatirma agi kontrol edilmeli"
+        "Haber 60 gunden eski; kampanya durumu bilinmiyor"
       ],
       "status": "Dogrulanmamis haber",
       "verified": false,
@@ -174,12 +148,10 @@
       "source": "news.google.com",
       "published": "2026-08-16T07:00:00+00:00",
       "description": "1 Million XRP Reward: Binance Announces Four More Weeks of RLUSD Airdrop TradingView",
-      "category": "yellow",
-      "category_tr": "Incelenmeli",
+      "category": "red",
+      "category_tr": "Uygun degil",
       "reasons": [
-        "Ucretsiz katilim kosullari dogrulanmadi",
-        "Kampanya tarihi ve Turkiye uygunlugu kontrol edilmeli",
-        "Binance TR listeleme ve yatirma agi kontrol edilmeli"
+        "Haber 60 gunden eski; kampanya durumu bilinmiyor"
       ],
       "status": "Dogrulanmamis haber",
       "verified": false,
@@ -192,30 +164,10 @@
       "source": "news.google.com",
       "published": "2026-08-13T07:00:00+00:00",
       "description": "One of the Biggest Airdrops in Recent Times: Sweep Airdrop Binance",
-      "category": "yellow",
-      "category_tr": "Incelenmeli",
+      "category": "red",
+      "category_tr": "Uygun degil",
       "reasons": [
-        "Ucretsiz katilim kosullari dogrulanmadi",
-        "Kampanya tarihi ve Turkiye uygunlugu kontrol edilmeli",
-        "Binance TR listeleme ve yatirma agi kontrol edilmeli"
-      ],
-      "status": "Dogrulanmamis haber",
-      "verified": false,
-      "free_confirmed": false,
-      "binance_tr_confirmed": false
-    },
-    {
-      "title": "Extension to the USD1 Airdrop Campaign (2026-08-07) - Binance",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORDFEclUzVlJuOWI5X0NvUUNyWWZrNGRROTcyOHdOeWd2b2l0NHpoektBd1NjbVJ2Z0p3NzZETFhMeDg5M0tFS1loTFc0S2hjTkVEb0EtMXdPVE81TkNQNjBlMnVQUmlpWEtoVmZ2Mm9uUGZ4SFZ5Y085d0hjLXR2eXMydkRrNE1RRmJCOHpKUlU?oc=5",
-      "source": "news.google.com",
-      "published": "2026-08-07T07:00:00+00:00",
-      "description": "Extension to the USD1 Airdrop Campaign (2026-08-07) Binance",
-      "category": "yellow",
-      "category_tr": "Incelenmeli",
-      "reasons": [
-        "Ucretsiz katilim kosullari dogrulanmadi",
-        "Kampanya tarihi ve Turkiye uygunlugu kontrol edilmeli",
-        "Binance TR listeleme ve yatirma agi kontrol edilmeli"
+        "Haber 60 gunden eski; kampanya durumu bilinmiyor"
       ],
       "status": "Dogrulanmamis haber",
       "verified": false,
@@ -228,12 +180,10 @@
       "source": "news.google.com",
       "published": "2026-07-27T07:00:00+00:00",
       "description": "Margex Unveils $2.7M Bitcoin Airdrop Campaign With \"Never Sell — But Trade\" Initiative Benzinga",
-      "category": "yellow",
-      "category_tr": "Incelenmeli",
+      "category": "red",
+      "category_tr": "Uygun degil",
       "reasons": [
-        "Ucretsiz katilim kosullari dogrulanmadi",
-        "Kampanya tarihi ve Turkiye uygunlugu kontrol edilmeli",
-        "Binance TR listeleme ve yatirma agi kontrol edilmeli"
+        "Haber 60 gunden eski; kampanya durumu bilinmiyor"
       ],
       "status": "Dogrulanmamis haber",
       "verified": false,
@@ -246,12 +196,10 @@
       "source": "news.google.com",
       "published": "2026-07-16T07:00:00+00:00",
       "description": "X Drops Club: Daily Crypto Airdrops on OKX OKX",
-      "category": "yellow",
-      "category_tr": "Incelenmeli",
+      "category": "red",
+      "category_tr": "Uygun degil",
       "reasons": [
-        "Ucretsiz katilim kosullari dogrulanmadi",
-        "Kampanya tarihi ve Turkiye uygunlugu kontrol edilmeli",
-        "Binance TR listeleme ve yatirma agi kontrol edilmeli"
+        "Haber 60 gunden eski; kampanya durumu bilinmiyor"
       ],
       "status": "Dogrulanmamis haber",
       "verified": false,
@@ -264,12 +212,10 @@
       "source": "news.google.com",
       "published": "2026-06-29T07:00:00+00:00",
       "description": "Ansem Airdrops $7M of $ANSEM Memecoin in Bid to Reach 1M Holders The Defiant",
-      "category": "yellow",
-      "category_tr": "Incelenmeli",
+      "category": "red",
+      "category_tr": "Uygun degil",
       "reasons": [
-        "Ucretsiz katilim kosullari dogrulanmadi",
-        "Kampanya tarihi ve Turkiye uygunlugu kontrol edilmeli",
-        "Binance TR listeleme ve yatirma agi kontrol edilmeli"
+        "Haber 60 gunden eski; kampanya durumu bilinmiyor"
       ],
       "status": "Dogrulanmamis haber",
       "verified": false,
@@ -282,12 +228,11 @@
       "source": "news.google.com",
       "published": "2026-06-19T07:00:00+00:00",
       "description": "Top 11 Best Crypto Airdrops to Join in 2026 99Bitcoins",
-      "category": "yellow",
-      "category_tr": "Incelenmeli",
+      "category": "guide",
+      "category_tr": "Genel rehber",
       "reasons": [
-        "Ucretsiz katilim kosullari dogrulanmadi",
-        "Kampanya tarihi ve Turkiye uygunlugu kontrol edilmeli",
-        "Binance TR listeleme ve yatirma agi kontrol edilmeli"
+        "Genel rehber: tek bir kampanya degil",
+        "Projeleri ayri ayri incele"
       ],
       "status": "Dogrulanmamis haber",
       "verified": false,
@@ -300,12 +245,10 @@
       "source": "news.google.com",
       "published": "2026-06-15T07:00:00+00:00",
       "description": "Top 10 Telegram Channels for Airdrops in 2026 Incrypted",
-      "category": "yellow",
-      "category_tr": "Incelenmeli",
+      "category": "red",
+      "category_tr": "Uygun degil",
       "reasons": [
-        "Ucretsiz katilim kosullari dogrulanmadi",
-        "Kampanya tarihi ve Turkiye uygunlugu kontrol edilmeli",
-        "Binance TR listeleme ve yatirma agi kontrol edilmeli"
+        "Haber 60 gunden eski; kampanya durumu bilinmiyor"
       ],
       "status": "Dogrulanmamis haber",
       "verified": false,
@@ -318,12 +261,10 @@
       "source": "news.google.com",
       "published": "2026-03-19T07:00:00+00:00",
       "description": "OpenClaw GitHub phishing scam uses fake $5,000 token airdrops gain wallet access CoinDesk",
-      "category": "yellow",
-      "category_tr": "Incelenmeli",
+      "category": "red",
+      "category_tr": "Uygun degil",
       "reasons": [
-        "Ucretsiz katilim kosullari dogrulanmadi",
-        "Kampanya tarihi ve Turkiye uygunlugu kontrol edilmeli",
-        "Binance TR listeleme ve yatirma agi kontrol edilmeli"
+        "Haber 60 gunden eski; kampanya durumu bilinmiyor"
       ],
       "status": "Dogrulanmamis haber",
       "verified": false,
@@ -336,12 +277,10 @@
       "source": "news.google.com",
       "published": "2026-03-01T08:00:00+00:00",
       "description": "March Super Airdrop: $50,000 USDT Allocation For Grabs, Complete Tasks & Farm Points Binance",
-      "category": "yellow",
-      "category_tr": "Incelenmeli",
+      "category": "red",
+      "category_tr": "Uygun degil",
       "reasons": [
-        "Ucretsiz katilim kosullari dogrulanmadi",
-        "Kampanya tarihi ve Turkiye uygunlugu kontrol edilmeli",
-        "Binance TR listeleme ve yatirma agi kontrol edilmeli"
+        "Haber 60 gunden eski; kampanya durumu bilinmiyor"
       ],
       "status": "Dogrulanmamis haber",
       "verified": false,
@@ -354,12 +293,11 @@
       "source": "news.google.com",
       "published": "2025-12-03T08:00:00+00:00",
       "description": "Crypto Airdrop Guide 2025: Safely Claim Free Crypto Rewards OKX",
-      "category": "yellow",
-      "category_tr": "Incelenmeli",
+      "category": "guide",
+      "category_tr": "Genel rehber",
       "reasons": [
-        "Ucretsiz katilim kosullari dogrulanmadi",
-        "Kampanya tarihi ve Turkiye uygunlugu kontrol edilmeli",
-        "Binance TR listeleme ve yatirma agi kontrol edilmeli"
+        "Genel rehber: tek bir kampanya degil",
+        "Projeleri ayri ayri incele"
       ],
       "status": "Dogrulanmamis haber",
       "verified": false,
@@ -372,12 +310,10 @@
       "source": "news.google.com",
       "published": "2025-12-01T08:00:00+00:00",
       "description": "OKX X Drops Club Guide: How to Earn Crypto Airdrops OKX",
-      "category": "yellow",
-      "category_tr": "Incelenmeli",
+      "category": "red",
+      "category_tr": "Uygun degil",
       "reasons": [
-        "Ucretsiz katilim kosullari dogrulanmadi",
-        "Kampanya tarihi ve Turkiye uygunlugu kontrol edilmeli",
-        "Binance TR listeleme ve yatirma agi kontrol edilmeli"
+        "Haber 60 gunden eski; kampanya durumu bilinmiyor"
       ],
       "status": "Dogrulanmamis haber",
       "verified": false,
@@ -390,12 +326,10 @@
       "source": "news.google.com",
       "published": "2025-12-01T08:00:00+00:00",
       "description": "How does airdrops work OKX",
-      "category": "yellow",
-      "category_tr": "Incelenmeli",
+      "category": "red",
+      "category_tr": "Uygun degil",
       "reasons": [
-        "Ucretsiz katilim kosullari dogrulanmadi",
-        "Kampanya tarihi ve Turkiye uygunlugu kontrol edilmeli",
-        "Binance TR listeleme ve yatirma agi kontrol edilmeli"
+        "Haber 60 gunden eski; kampanya durumu bilinmiyor"
       ],
       "status": "Dogrulanmamis haber",
       "verified": false,
@@ -408,12 +342,10 @@
       "source": "news.google.com",
       "published": "2025-10-30T07:00:00+00:00",
       "description": "What is Crypto Airdrops and How to Participate Safely OKX",
-      "category": "yellow",
-      "category_tr": "Incelenmeli",
+      "category": "red",
+      "category_tr": "Uygun degil",
       "reasons": [
-        "Ucretsiz katilim kosullari dogrulanmadi",
-        "Kampanya tarihi ve Turkiye uygunlugu kontrol edilmeli",
-        "Binance TR listeleme ve yatirma agi kontrol edilmeli"
+        "Haber 60 gunden eski; kampanya durumu bilinmiyor"
       ],
       "status": "Dogrulanmamis haber",
       "verified": false,
@@ -426,12 +358,10 @@
       "source": "news.google.com",
       "published": "2025-10-26T07:00:00+00:00",
       "description": "How to Earn Airdrop LIGHT Points: Unlock Rewards with These Proven Strategies OKX",
-      "category": "yellow",
-      "category_tr": "Incelenmeli",
+      "category": "red",
+      "category_tr": "Uygun degil",
       "reasons": [
-        "Ucretsiz katilim kosullari dogrulanmadi",
-        "Kampanya tarihi ve Turkiye uygunlugu kontrol edilmeli",
-        "Binance TR listeleme ve yatirma agi kontrol edilmeli"
+        "Haber 60 gunden eski; kampanya durumu bilinmiyor"
       ],
       "status": "Dogrulanmamis haber",
       "verified": false,
@@ -444,12 +374,10 @@
       "source": "news.google.com",
       "published": "2025-07-25T07:00:00+00:00",
       "description": "Hyperliquid competitor attracts $100m in deposits as airdrop hunters pile in dlnews.com",
-      "category": "yellow",
-      "category_tr": "Incelenmeli",
+      "category": "red",
+      "category_tr": "Uygun degil",
       "reasons": [
-        "Ucretsiz katilim kosullari dogrulanmadi",
-        "Kampanya tarihi ve Turkiye uygunlugu kontrol edilmeli",
-        "Binance TR listeleme ve yatirma agi kontrol edilmeli"
+        "Haber 60 gunden eski; kampanya durumu bilinmiyor"
       ],
       "status": "Dogrulanmamis haber",
       "verified": false,
@@ -462,12 +390,11 @@
       "source": "news.google.com",
       "published": "2025-02-17T08:00:00+00:00",
       "description": "DIN Airdrop Guide: How to Participate and Claim DIN Airdrop CoinMarketCap",
-      "category": "yellow",
-      "category_tr": "Incelenmeli",
+      "category": "guide",
+      "category_tr": "Genel rehber",
       "reasons": [
-        "Ucretsiz katilim kosullari dogrulanmadi",
-        "Kampanya tarihi ve Turkiye uygunlugu kontrol edilmeli",
-        "Binance TR listeleme ve yatirma agi kontrol edilmeli"
+        "Genel rehber: tek bir kampanya degil",
+        "Projeleri ayri ayri incele"
       ],
       "status": "Dogrulanmamis haber",
       "verified": false,
@@ -480,12 +407,10 @@
       "source": "news.google.com",
       "published": "2025-01-21T08:00:00+00:00",
       "description": "About SOLV Exclusive Airdrop Campaign OKX",
-      "category": "yellow",
-      "category_tr": "Incelenmeli",
+      "category": "red",
+      "category_tr": "Uygun degil",
       "reasons": [
-        "Ucretsiz katilim kosullari dogrulanmadi",
-        "Kampanya tarihi ve Turkiye uygunlugu kontrol edilmeli",
-        "Binance TR listeleme ve yatirma agi kontrol edilmeli"
+        "Haber 60 gunden eski; kampanya durumu bilinmiyor"
       ],
       "status": "Dogrulanmamis haber",
       "verified": false,
@@ -498,12 +423,10 @@
       "source": "news.google.com",
       "published": "2025-01-19T08:00:00+00:00",
       "description": "Crypto airdrop: the best yield opportunities of the ZKsync Ignite campaign Binance",
-      "category": "yellow",
-      "category_tr": "Incelenmeli",
+      "category": "red",
+      "category_tr": "Uygun degil",
       "reasons": [
-        "Ucretsiz katilim kosullari dogrulanmadi",
-        "Kampanya tarihi ve Turkiye uygunlugu kontrol edilmeli",
-        "Binance TR listeleme ve yatirma agi kontrol edilmeli"
+        "Haber 60 gunden eski; kampanya durumu bilinmiyor"
       ],
       "status": "Dogrulanmamis haber",
       "verified": false,
@@ -516,12 +439,11 @@
       "source": "news.google.com",
       "published": "2024-09-20T07:00:00+00:00",
       "description": "Best Crypto Airdrops for 2024 Binance",
-      "category": "yellow",
-      "category_tr": "Incelenmeli",
+      "category": "guide",
+      "category_tr": "Genel rehber",
       "reasons": [
-        "Ucretsiz katilim kosullari dogrulanmadi",
-        "Kampanya tarihi ve Turkiye uygunlugu kontrol edilmeli",
-        "Binance TR listeleme ve yatirma agi kontrol edilmeli"
+        "Genel rehber: tek bir kampanya degil",
+        "Projeleri ayri ayri incele"
       ],
       "status": "Dogrulanmamis haber",
       "verified": false,
@@ -534,12 +456,26 @@
       "source": "news.google.com",
       "published": "2024-07-01T07:00:00+00:00",
       "description": "'Moonray' Begins Play-to-Airdrop Push Alongside Epic Games Store Launch Decrypt",
-      "category": "yellow",
-      "category_tr": "Incelenmeli",
+      "category": "red",
+      "category_tr": "Uygun degil",
       "reasons": [
-        "Ucretsiz katilim kosullari dogrulanmadi",
-        "Kampanya tarihi ve Turkiye uygunlugu kontrol edilmeli",
-        "Binance TR listeleme ve yatirma agi kontrol edilmeli"
+        "Haber 60 gunden eski; kampanya durumu bilinmiyor"
+      ],
+      "status": "Dogrulanmamis haber",
+      "verified": false,
+      "free_confirmed": false,
+      "binance_tr_confirmed": false
+    },
+    {
+      "title": "Blockchains With Potential Airdrops - CryptoRank",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZUtGUTFnZTk5cEg0emltQW9wTWtkclNvTGN2a3gzX2oyeHBaY2xxc3lwZGZJdXI0cGgtZEkxMzVHRmNPb0YtSldlTlF6bWxyTFBpeW5qOEdRYkk1VUdrYVVfX3NEZm0zaGVVNUx2WGY4YURodHJYckRFckdZaFdiU01R?oc=5",
+      "source": "news.google.com",
+      "published": "2024-05-08T07:00:00+00:00",
+      "description": "Blockchains With Potential Airdrops CryptoRank",
+      "category": "red",
+      "category_tr": "Uygun degil",
+      "reasons": [
+        "Haber 60 gunden eski; kampanya durumu bilinmiyor"
       ],
       "status": "Dogrulanmamis haber",
       "verified": false,
@@ -552,12 +488,10 @@
       "source": "news.google.com",
       "published": "2024-04-12T07:00:00+00:00",
       "description": "Join the OMNI Airdrop Simply By Growing Your CRO Holdings Crypto.com",
-      "category": "yellow",
-      "category_tr": "Incelenmeli",
+      "category": "red",
+      "category_tr": "Uygun degil",
       "reasons": [
-        "Ucretsiz katilim kosullari dogrulanmadi",
-        "Kampanya tarihi ve Turkiye uygunlugu kontrol edilmeli",
-        "Binance TR listeleme ve yatirma agi kontrol edilmeli"
+        "Haber 60 gunden eski; kampanya durumu bilinmiyor"
       ],
       "status": "Dogrulanmamis haber",
       "verified": false,
@@ -570,12 +504,10 @@
       "source": "news.google.com",
       "published": "2024-04-10T07:00:00+00:00",
       "description": "Satoshi Protocol: First CDP on Bitcoin Layer2, 500k OSHI Airdrop with Binance wallet and BEVM The Defiant",
-      "category": "yellow",
-      "category_tr": "Incelenmeli",
+      "category": "red",
+      "category_tr": "Uygun degil",
       "reasons": [
-        "Ucretsiz katilim kosullari dogrulanmadi",
-        "Kampanya tarihi ve Turkiye uygunlugu kontrol edilmeli",
-        "Binance TR listeleme ve yatirma agi kontrol edilmeli"
+        "Haber 60 gunden eski; kampanya durumu bilinmiyor"
       ],
       "status": "Dogrulanmamis haber",
       "verified": false,
@@ -588,30 +520,10 @@
       "source": "news.google.com",
       "published": "2024-03-21T07:00:00+00:00",
       "description": "💵 $85.000 Airdrop Binance Web3 Wallet 🚀 Binance",
-      "category": "yellow",
-      "category_tr": "Incelenmeli",
+      "category": "red",
+      "category_tr": "Uygun degil",
       "reasons": [
-        "Ucretsiz katilim kosullari dogrulanmadi",
-        "Kampanya tarihi ve Turkiye uygunlugu kontrol edilmeli",
-        "Binance TR listeleme ve yatirma agi kontrol edilmeli"
-      ],
-      "status": "Dogrulanmamis haber",
-      "verified": false,
-      "free_confirmed": false,
-      "binance_tr_confirmed": false
-    },
-    {
-      "title": "Saga Network Launches Game Publishing Arm Amid Airdrop Campaign - Decrypt",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUE9odE5RVmlHVE8xLVd4d2FDb3ZJb2VnXy1uQ1VLMVZvU0V4Smt1X0Y3a3FPcnhucVVBRzF2Tm1jS1VzQkl3X3F6a3NZTFh1YU9KcC0wd2NlRXg3MlNaWDlTbFVhZ2dpTm1EdGMtOXZtUEM2WUFxbEVnZ3dpYTlJaA?oc=5",
-      "source": "news.google.com",
-      "published": "2024-03-19T07:00:00+00:00",
-      "description": "Saga Network Launches Game Publishing Arm Amid Airdrop Campaign Decrypt",
-      "category": "yellow",
-      "category_tr": "Incelenmeli",
-      "reasons": [
-        "Ucretsiz katilim kosullari dogrulanmadi",
-        "Kampanya tarihi ve Turkiye uygunlugu kontrol edilmeli",
-        "Binance TR listeleme ve yatirma agi kontrol edilmeli"
+        "Haber 60 gunden eski; kampanya durumu bilinmiyor"
       ],
       "status": "Dogrulanmamis haber",
       "verified": false,
@@ -624,12 +536,11 @@
       "source": "news.google.com",
       "published": "2024-03-12T07:00:00+00:00",
       "description": "Top 5 crypto airdrops to watch in 2024: Free tokens that will be distributed to holders this year The Times of India",
-      "category": "yellow",
-      "category_tr": "Incelenmeli",
+      "category": "guide",
+      "category_tr": "Genel rehber",
       "reasons": [
-        "Ucretsiz katilim kosullari dogrulanmadi",
-        "Kampanya tarihi ve Turkiye uygunlugu kontrol edilmeli",
-        "Binance TR listeleme ve yatirma agi kontrol edilmeli"
+        "Genel rehber: tek bir kampanya degil",
+        "Projeleri ayri ayri incele"
       ],
       "status": "Dogrulanmamis haber",
       "verified": false,
@@ -642,12 +553,10 @@
       "source": "news.google.com",
       "published": "2024-02-29T08:00:00+00:00",
       "description": "Portal Airdrop Begins as Ethereum Gaming Token Hits $425 Million Market Cap Decrypt",
-      "category": "yellow",
-      "category_tr": "Incelenmeli",
+      "category": "red",
+      "category_tr": "Uygun degil",
       "reasons": [
-        "Ucretsiz katilim kosullari dogrulanmadi",
-        "Kampanya tarihi ve Turkiye uygunlugu kontrol edilmeli",
-        "Binance TR listeleme ve yatirma agi kontrol edilmeli"
+        "Haber 60 gunden eski; kampanya durumu bilinmiyor"
       ],
       "status": "Dogrulanmamis haber",
       "verified": false,
@@ -660,12 +569,10 @@
       "source": "news.google.com",
       "published": "2024-02-19T08:00:00+00:00",
       "description": "PIXEL Debuts to $441M Market Cap as Ronin Gamers Get Airdrop Tokens Decrypt",
-      "category": "yellow",
-      "category_tr": "Incelenmeli",
+      "category": "red",
+      "category_tr": "Uygun degil",
       "reasons": [
-        "Ucretsiz katilim kosullari dogrulanmadi",
-        "Kampanya tarihi ve Turkiye uygunlugu kontrol edilmeli",
-        "Binance TR listeleme ve yatirma agi kontrol edilmeli"
+        "Haber 60 gunden eski; kampanya durumu bilinmiyor"
       ],
       "status": "Dogrulanmamis haber",
       "verified": false,
@@ -678,12 +585,10 @@
       "source": "news.google.com",
       "published": "2024-02-15T08:00:00+00:00",
       "description": "How to Make the Most of the 'Nifty Island' Play-to-Airdrop Campaign Decrypt",
-      "category": "yellow",
-      "category_tr": "Incelenmeli",
+      "category": "red",
+      "category_tr": "Uygun degil",
       "reasons": [
-        "Ucretsiz katilim kosullari dogrulanmadi",
-        "Kampanya tarihi ve Turkiye uygunlugu kontrol edilmeli",
-        "Binance TR listeleme ve yatirma agi kontrol edilmeli"
+        "Haber 60 gunden eski; kampanya durumu bilinmiyor"
       ],
       "status": "Dogrulanmamis haber",
       "verified": false,
@@ -696,12 +601,10 @@
       "source": "news.google.com",
       "published": "2024-02-10T08:00:00+00:00",
       "description": "This Week in Crypto Games: ‘Pixels’ Airdrop Begins, ‘Shrapnel’ Kicks Off $100K Showdown Decrypt",
-      "category": "yellow",
-      "category_tr": "Incelenmeli",
+      "category": "red",
+      "category_tr": "Uygun degil",
       "reasons": [
-        "Ucretsiz katilim kosullari dogrulanmadi",
-        "Kampanya tarihi ve Turkiye uygunlugu kontrol edilmeli",
-        "Binance TR listeleme ve yatirma agi kontrol edilmeli"
+        "Haber 60 gunden eski; kampanya durumu bilinmiyor"
       ],
       "status": "Dogrulanmamis haber",
       "verified": false,
@@ -714,12 +617,10 @@
       "source": "news.google.com",
       "published": "2024-02-09T08:00:00+00:00",
       "description": "'Pixels' Airdrop Begins Ahead of Ronin Game's Token Launch Decrypt",
-      "category": "yellow",
-      "category_tr": "Incelenmeli",
+      "category": "red",
+      "category_tr": "Uygun degil",
       "reasons": [
-        "Ucretsiz katilim kosullari dogrulanmadi",
-        "Kampanya tarihi ve Turkiye uygunlugu kontrol edilmeli",
-        "Binance TR listeleme ve yatirma agi kontrol edilmeli"
+        "Haber 60 gunden eski; kampanya durumu bilinmiyor"
       ],
       "status": "Dogrulanmamis haber",
       "verified": false,
@@ -732,12 +633,10 @@
       "source": "news.google.com",
       "published": "2024-01-25T08:00:00+00:00",
       "description": "‘Pixels’ Game Gives Out NFTs, Ronin Tokens Ahead of Airdrop Decrypt",
-      "category": "yellow",
-      "category_tr": "Incelenmeli",
+      "category": "red",
+      "category_tr": "Uygun degil",
       "reasons": [
-        "Ucretsiz katilim kosullari dogrulanmadi",
-        "Kampanya tarihi ve Turkiye uygunlugu kontrol edilmeli",
-        "Binance TR listeleme ve yatirma agi kontrol edilmeli"
+        "Haber 60 gunden eski; kampanya durumu bilinmiyor"
       ],
       "status": "Dogrulanmamis haber",
       "verified": false,
@@ -750,12 +649,10 @@
       "source": "news.google.com",
       "published": "2024-01-18T08:00:00+00:00",
       "description": "PIXEL Token Launch 'Very Close' as Pixels Game Sets Play-to-Airdrop End Decrypt",
-      "category": "yellow",
-      "category_tr": "Incelenmeli",
+      "category": "red",
+      "category_tr": "Uygun degil",
       "reasons": [
-        "Ucretsiz katilim kosullari dogrulanmadi",
-        "Kampanya tarihi ve Turkiye uygunlugu kontrol edilmeli",
-        "Binance TR listeleme ve yatirma agi kontrol edilmeli"
+        "Haber 60 gunden eski; kampanya durumu bilinmiyor"
       ],
       "status": "Dogrulanmamis haber",
       "verified": false,
@@ -768,12 +665,10 @@
       "source": "news.google.com",
       "published": "2023-12-20T08:00:00+00:00",
       "description": "Saga Blockchain Launches ‘Play-to-Airdrop’ Game Tournaments—Here's How to Earn Decrypt",
-      "category": "yellow",
-      "category_tr": "Incelenmeli",
+      "category": "red",
+      "category_tr": "Uygun degil",
       "reasons": [
-        "Ucretsiz katilim kosullari dogrulanmadi",
-        "Kampanya tarihi ve Turkiye uygunlugu kontrol edilmeli",
-        "Binance TR listeleme ve yatirma agi kontrol edilmeli"
+        "Haber 60 gunden eski; kampanya durumu bilinmiyor"
       ],
       "status": "Dogrulanmamis haber",
       "verified": false,
@@ -786,12 +681,10 @@
       "source": "news.google.com",
       "published": "2023-12-07T08:00:00+00:00",
       "description": "Instructions For Participating In Binance Airdrop Binance",
-      "category": "yellow",
-      "category_tr": "Incelenmeli",
+      "category": "red",
+      "category_tr": "Uygun degil",
       "reasons": [
-        "Ucretsiz katilim kosullari dogrulanmadi",
-        "Kampanya tarihi ve Turkiye uygunlugu kontrol edilmeli",
-        "Binance TR listeleme ve yatirma agi kontrol edilmeli"
+        "Haber 60 gunden eski; kampanya durumu bilinmiyor"
       ],
       "status": "Dogrulanmamis haber",
       "verified": false,
@@ -804,12 +697,10 @@
       "source": "news.google.com",
       "published": "2023-06-09T07:00:00+00:00",
       "description": "Free Tokens for Everyone: A Comprehensive Guide to Crypto Airdrops Coinpedia",
-      "category": "yellow",
-      "category_tr": "Incelenmeli",
+      "category": "red",
+      "category_tr": "Uygun degil",
       "reasons": [
-        "Ucretsiz katilim kosullari dogrulanmadi",
-        "Kampanya tarihi ve Turkiye uygunlugu kontrol edilmeli",
-        "Binance TR listeleme ve yatirma agi kontrol edilmeli"
+        "Haber 60 gunden eski; kampanya durumu bilinmiyor"
       ],
       "status": "Dogrulanmamis haber",
       "verified": false,
@@ -822,12 +713,10 @@
       "source": "news.google.com",
       "published": "2021-10-25T07:00:00+00:00",
       "description": "Security PSA: Airdrop Phishing Campaign Coinbase",
-      "category": "yellow",
-      "category_tr": "Incelenmeli",
+      "category": "red",
+      "category_tr": "Uygun degil",
       "reasons": [
-        "Ucretsiz katilim kosullari dogrulanmadi",
-        "Kampanya tarihi ve Turkiye uygunlugu kontrol edilmeli",
-        "Binance TR listeleme ve yatirma agi kontrol edilmeli"
+        "Haber 60 gunden eski; kampanya durumu bilinmiyor"
       ],
       "status": "Dogrulanmamis haber",
       "verified": false,
@@ -840,12 +729,10 @@
       "source": "news.google.com",
       "published": "2018-09-07T07:00:00+00:00",
       "description": "How to Execute an Airdrop Campaign For Your ICO www.entrepreneur.com",
-      "category": "yellow",
-      "category_tr": "Incelenmeli",
+      "category": "red",
+      "category_tr": "Uygun degil",
       "reasons": [
-        "Ucretsiz katilim kosullari dogrulanmadi",
-        "Kampanya tarihi ve Turkiye uygunlugu kontrol edilmeli",
-        "Binance TR listeleme ve yatirma agi kontrol edilmeli"
+        "Haber 60 gunden eski; kampanya durumu bilinmiyor"
       ],
       "status": "Dogrulanmamis haber",
       "verified": false,
