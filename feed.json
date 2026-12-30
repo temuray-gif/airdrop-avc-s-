@@ -1,6 +1,6 @@
 {
   "version": "4.0",
-  "updated": "2026-12-30T07:38:39.981085+00:00",
+  "updated": "2026-12-30T13:26:03.240687+00:00",
   "summary": {
     "total": 45,
     "green": 0,
@@ -180,22 +180,6 @@
       "source": "news.google.com",
       "published": "2026-07-27T07:00:00+00:00",
       "description": "Margex Unveils $2.7M Bitcoin Airdrop Campaign With \"Never Sell — But Trade\" Initiative Benzinga",
-      "category": "red",
-      "category_tr": "Uygun degil",
-      "reasons": [
-        "Haber 60 gunden eski; kampanya durumu bilinmiyor"
-      ],
-      "status": "Dogrulanmamis haber",
-      "verified": false,
-      "free_confirmed": false,
-      "binance_tr_confirmed": false
-    },
-    {
-      "title": "X Drops Club: Daily Crypto Airdrops on OKX - OKX",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE44cVlaaGlZazRVU0dxSUNnWDdEZzZqZnc5b2JBb20tRWNfNExhUnNZQ0xDQnptTUZ1SWNqaGhyRUFPOG1KaEMwZGpiTFB6eVlrSnhFOGtMYVd2M1FBX0ZJSzUxOWVjUQ?oc=5",
-      "source": "news.google.com",
-      "published": "2026-07-16T07:00:00+00:00",
-      "description": "X Drops Club: Daily Crypto Airdrops on OKX OKX",
       "category": "red",
       "category_tr": "Uygun degil",
       "reasons": [
@@ -456,6 +440,22 @@
       "source": "news.google.com",
       "published": "2024-07-01T07:00:00+00:00",
       "description": "'Moonray' Begins Play-to-Airdrop Push Alongside Epic Games Store Launch Decrypt",
+      "category": "red",
+      "category_tr": "Uygun degil",
+      "reasons": [
+        "Haber 60 gunden eski; kampanya durumu bilinmiyor"
+      ],
+      "status": "Dogrulanmamis haber",
+      "verified": false,
+      "free_confirmed": false,
+      "binance_tr_confirmed": false
+    },
+    {
+      "title": "Blockchains With Potential Airdrops - CryptoRank",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZUtGUTFnZTk5cEg0emltQW9wTWtkclNvTGN2a3gzX2oyeHBaY2xxc3lwZGZJdXI0cGgtZEkxMzVHRmNPb0YtSldlTlF6bWxyTFBpeW5qOEdRYkk1VUdrYVVfX3NEZm0zaGVVNUx2WGY4YURodHJYckRFckdZaFdiU01R?oc=5",
+      "source": "news.google.com",
+      "published": "2024-05-08T07:00:00+00:00",
+      "description": "Blockchains With Potential Airdrops CryptoRank",
       "category": "red",
       "category_tr": "Uygun degil",
       "reasons": [
