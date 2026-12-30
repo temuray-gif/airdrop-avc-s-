@@ -1,173 +1,856 @@
 {
-  "updated": "2026-12-30T00:41:05.692369+00:00",
+  "version": "3.0",
+  "updated": "2026-12-30T00:53:48.314164+00:00",
+  "summary": {
+    "total": 47,
+    "green": 0,
+    "yellow": 46,
+    "red": 1
+  },
   "items": [
     {
-      "title": "Margex Unveils $2.7M Bitcoin Airdrop Campaign With \"Never Sell — But Trade\" Initiative - Benzinga",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQmVSRzBaVDc3YVpXUjJCZ2lqbk5aeEl6Qk0tQ1U3R2E1di13NWxpazdjYi1kVFNqZGdidVZmZTJiTFVlM2lsa19DdnNVQ1QyclRqRDFOSk5GazVJbmtWSlNtNnZmMWRvSHpFa1VmMkRERVFlY1JQdUFuU3NOY0JjS2d0UEl1clpJTUpFVUtRUU5TaGVxQ1NxU1huVEhIaHJqZ0Q5WllyN0pidUptaTVpTjJDX3g?oc=5",
+      "title": "Crypto Airdrops: Top Upcoming Airdrops & How to Claim - CoinDCX",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE90MUdwRGRBSlQydDA5cWttcU50YnQ0X3ViVDIxdDZCYTlFczk5MW9QY0J1bm56ZWZ3V0swTm5iMjNPcGFSUmU4V3ZPLVVtaU5SYkpYdlhUMUduWHdOYVdRVUNOUTlPUHFkQVBn?oc=5",
       "source": "news.google.com",
-      "status": "Dogrulanmamis haber / uygunluk kontrolu gerekli"
+      "published": "2026-12-07T08:00:00+00:00",
+      "description": "Crypto Airdrops: Top Upcoming Airdrops & How to Claim CoinDCX",
+      "category": "yellow",
+      "category_tr": "Incelenmeli",
+      "reasons": [
+        "Ucretsiz katilim kosullari dogrulanmadi",
+        "Kampanya tarihi ve Turkiye uygunlugu kontrol edilmeli",
+        "Binance TR listeleme ve yatirma agi kontrol edilmeli"
+      ],
+      "status": "Dogrulanmamis haber",
+      "verified": false,
+      "free_confirmed": false,
+      "binance_tr_confirmed": false
     },
     {
       "title": "🚀 Best Crypto Airdrops December 2026 - Bitcoin Foundation",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4xZk80alVYYjdRcWFmbzQ4azFJd0ZSaFI2V1RIN1NSTzBWS1M0N0JrRk5qSGpKdVZoREYybFdGdWV0UnR4WWlRcVRuMHplMGRsbGhtQjVNTkFKUXBNNXdxVGVsTVBPMzRIUHJpLUFidDU1RVFiVGRFME1B?oc=5",
       "source": "news.google.com",
-      "status": "Dogrulanmamis haber / uygunluk kontrolu gerekli"
-    },
-    {
-      "title": "1 Million XRP Reward: Binance Announces Four More Weeks of RLUSD Airdrop - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVEN0QXptanNkZHdIc2ZmdXo0TUFNM3F5T0prTFpGUDQ0X2F0cjBHVUJPanVJUXhrU2E5SVl3blhiWWRIYTdZLWdnS0d3QURMcEJxNWVudmNqX1JYT01veEVmU1FfMXBSNUpjOGU5YVdsYk9HTEY2NUtVRTQwblJJRFA2eHUzbnVNSDB0ODJPZXM1RzBUU3FXRDJVU3VaYjFaa01rUURmUUM1QTVkdElLeFNXXzdvUlkteUEzbHdlTktwNm43d3pydA?oc=5",
-      "source": "news.google.com",
-      "status": "Dogrulanmamis haber / uygunluk kontrolu gerekli"
-    },
-    {
-      "title": "Zoomex Launches 10 ETH Airdrop, Allocating 7 ETH to Futures Trading Rewards - BeInCrypto",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB5OEMtcjcySWVMVWJ5Ri1vTkJIaHZwYnR0dmEyWlYyUjZpN3BoaTVsb1ByTVQ1M2c5dUJwU1luX05qMlQ5Y0pQVWFJc1I0RmkwdHhfbTY0V1FLb1R1QXhobnREV1RCd3REYXlaLXZHeDZUb2xhQUJSVA?oc=5",
-      "source": "news.google.com",
-      "status": "Dogrulanmamis haber / uygunluk kontrolu gerekli"
-    },
-    {
-      "title": "Upcoming Crypto Airdrops in 2026 - CryptoRank",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBROG9YdUQzZ09vWnd2amxfQ0pvU282TGp4b3htcXdhVTltSVQtWmN5S2dPeFAzb2RkX09CdVFSUGI2SGdSZmJobzJ0dFI1Qzd2MEdJOVNrdV81MERvWkExd1pVRElYcG9lUHhzcnlSVkl6TlhjOEww?oc=5",
-      "source": "news.google.com",
-      "status": "Dogrulanmamis haber / uygunluk kontrolu gerekli"
-    },
-    {
-      "title": "Crypto Airdrops: Top Upcoming Airdrops & How to Claim - CoinDCX",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE90MUdwRGRBSlQydDA5cWttcU50YnQ0X3ViVDIxdDZCYTlFczk5MW9QY0J1bm56ZWZ3V0swTm5iMjNPcGFSUmU4V3ZPLVVtaU5SYkpYdlhUMUduWHdOYVdRVUNOUTlPUHFkQVBn?oc=5",
-      "source": "news.google.com",
-      "status": "Dogrulanmamis haber / uygunluk kontrolu gerekli"
-    },
-    {
-      "title": "One of the Biggest Airdrops in Recent Times: Sweep Airdrop - Binance",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1XX2xvR1BEYXJST0RmV01IQk5pTVVIcEFNZzJuX0lRbkZ2WGFJUXpmSGpDX1RTbkdfallXODhkTGRid2JOSDFVM295SExjRE1jZ3FmXzRCYUJGTU9BZmJnUHBpcEU?oc=5",
-      "source": "news.google.com",
-      "status": "Dogrulanmamis haber / uygunluk kontrolu gerekli"
+      "published": "2026-12-01T08:00:00+00:00",
+      "description": "🚀 Best Crypto Airdrops December 2026 Bitcoin Foundation",
+      "category": "yellow",
+      "category_tr": "Incelenmeli",
+      "reasons": [
+        "Ucretsiz katilim kosullari dogrulanmadi",
+        "Kampanya tarihi ve Turkiye uygunlugu kontrol edilmeli",
+        "Binance TR listeleme ve yatirma agi kontrol edilmeli"
+      ],
+      "status": "Dogrulanmamis haber",
+      "verified": false,
+      "free_confirmed": false,
+      "binance_tr_confirmed": false
     },
     {
       "title": "🚀 Best upcoming Crypto Airdrops December 2026 - Bitcoin Foundation",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcGpzSXZVRTZVa0p5R05NOUdraGNOUWxfazl5cHFKUlRLck14c2pPYzlXUEFtTXd5cEN0UzBYQk9QT3YwX2NxQjBySV8wYlBWZEVWMkgzUHk5dmpYQXBxNl9IZUlqTy0xZkd2OTJzNjNOWWg0UERtVHJGdmR0bGxrcHZSTHpRNVNZMzgxVjREdEJsdkgtaWQyLVFPMVI1NXRiSlNqRWphaw?oc=5",
       "source": "news.google.com",
-      "status": "Dogrulanmamis haber / uygunluk kontrolu gerekli"
-    },
-    {
-      "title": "OpenClaw GitHub phishing scam uses fake $5,000 token airdrops gain wallet access - CoinDesk",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeFBuaUhvajF2V05JbkFibmlERUJWaHRJVjhQa29DcVlIWkJGQjMtSEJKSTN5QnQtVjE5Skppa01zVzhjclBGNTRxc2VZcmw5MDNadGdEV3B1dzlORWVBYnRDMTBIOXgtdng2VG9uZEM3eFFiYmdrSW0xMDJBWDB4Zmp6Tm55aTVkYUd2M3VXaUM5NkFFOEpKY2NZUnBzc3hETjNPNnNTOERjZ2N4bUFEb29RQnYtWjB3TzBjeGZyVQ?oc=5",
-      "source": "news.google.com",
-      "status": "Dogrulanmamis haber / uygunluk kontrolu gerekli"
-    },
-    {
-      "title": "Top 10 Telegram Channels for Airdrops in 2026 - Incrypted",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1xTEZaNFdJWWZMUlA1cmdIZFhtQUMtcG5iT2pIOTVKZUlfZ3RSc1NzRkpqY2szWU9hdkZHZzY4c085cjRVVHpxZGZWaEVKQWdpemdGczJaS2UtQnRXWmZXaWRRWlc1U3c?oc=5",
-      "source": "news.google.com",
-      "status": "Dogrulanmamis haber / uygunluk kontrolu gerekli"
-    },
-    {
-      "title": "Bitget Launches New AI Trading Airdrop With Up To 105 USDT In Anthropic Stock Tokens - CoinGape",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUW9ibF90ZUN3MEFfcl9uSlg5TVlLYWJHTEh5dFRLd2gzSi1WWXpyTFpCcWhCNWhIaThnYUk1eVN1cUpacGNTLVBJZVo4QXoyeVZUOTYzMjRIcndSd21jN0Rjemc0TGFxRWx4MmNhaWhPbU85T19ScFFzTGMzVW1QeHJsWGhwbEd2R2J3N0R6ejhYTXA2OTdpclhyZGs2c01BbDlodW03WW1xUQ?oc=5",
-      "source": "news.google.com",
-      "status": "Dogrulanmamis haber / uygunluk kontrolu gerekli"
-    },
-    {
-      "title": "Top 11 Best Crypto Airdrops to Join in 2026 - 99Bitcoins",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBRR0VkZnNoZ0t6bUR6WEQzVWNHay1aU2hZUDZVVlhEUWFiUkVZQVpVWGxoS3BvYWFSNzd1MF9tdkRSWmtycEVDdFZpMG9feEljWXBtQW9SZkx4WVFkZVJWejl2N1l4ZTRFZmQ4?oc=5",
-      "source": "news.google.com",
-      "status": "Dogrulanmamis haber / uygunluk kontrolu gerekli"
-    },
-    {
-      "title": "Ansem Airdrops $7M of $ANSEM Memecoin in Bid to Reach 1M Holders - The Defiant",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTGV5bERUZXRjOE82VEtrQWFGVkdXTHpfaTctbmg4YnMyQXU3WU1LRldJZXJYOUZIMkEwSDhLV3QwbWVMMmIzdXZqUEZlQjZFZWxITkdQWUw5Skl3Q01pRDZRelV2QVN2MmljYzhDM2tFMUcyQlVQeFVpX05MX0s2VWRMUndRVnZqWjNjV1ZsTDZuZ0xOdkRMcVppeVVibzdfQnc?oc=5",
-      "source": "news.google.com",
-      "status": "Dogrulanmamis haber / uygunluk kontrolu gerekli"
-    },
-    {
-      "title": "Extension to the USD1 Airdrop Campaign (2026-09-04) - Binance",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVXJHRlZDeDlHd3o0RkRzenoxaXdjX2Q0TDdjTWJ4b3BlLXJabnZXRUdzYXRsbk9aUHptbG8zZ0FERl9Pc2hQWVpXaTVZMGV1MlFuelFyTmhZTEtxbEN0dkE1Z3NvNWFQenVCNmxSd2pHckpjb1hEd2tiOWkwc2JOVm5JSnhxY3lnODdPa2lkOVY?oc=5",
-      "source": "news.google.com",
-      "status": "Dogrulanmamis haber / uygunluk kontrolu gerekli"
-    },
-    {
-      "title": "Extension to the USD1 Airdrop Campaign (2026-08-07) - Binance",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORDFEclUzVlJuOWI5X0NvUUNyWWZrNGRROTcyOHdOeWd2b2l0NHpoektBd1NjbVJ2Z0p3NzZETFhMeDg5M0tFS1loTFc0S2hjTkVEb0EtMXdPVE81TkNQNjBlMnVQUmlpWEtoVmZ2Mm9uUGZ4SFZ5Y085d0hjLXR2eXMydkRrNE1RRmJCOHpKUlU?oc=5",
-      "source": "news.google.com",
-      "status": "Dogrulanmamis haber / uygunluk kontrolu gerekli"
-    },
-    {
-      "title": "Extension to the USD1 Airdrop Campaign (2026-10-02) | Binance announcement,Binance news - Binance",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSHUzeEtFVzEwd2tmU2p6OWg3eDZ6Si1LZDUwRkh3NDlSTjlYS0s4YjNJY0hWNjlQQ0pWQ1JFVFdrT29KSGV2U29NVjVtb2ZQdEwybWxlOVUzQ05PZXNPcFNuWFFjWm9McUNqVzN1RGgyZ1VPdTBMeTROTERRRjRqc1AzTG5RTkpNUWhIemZMRkI?oc=5",
-      "source": "news.google.com",
-      "status": "Dogrulanmamis haber / uygunluk kontrolu gerekli"
-    },
-    {
-      "title": "March Super Airdrop: $50,000 USDT Allocation For Grabs, Complete Tasks & Farm Points - Binance",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeG12MW5ua19GR1R1UGx3alZUM2MyRF9hZjVrS08wRGNhWEU2aUlPaUMtT1AxYTh4dEZILWV5ZDlJN01DQmVDaEtpYWlYNUttem9Tc1FpY3ZtZzJYTVBQRkJnbUNMcHU3UndrdmVub1IzS2praW9QWkRSRkpuVkFyS0dQQUlfN3JzbTdtY1kteEw?oc=5",
-      "source": "news.google.com",
-      "status": "Dogrulanmamis haber / uygunluk kontrolu gerekli"
-    },
-    {
-      "title": "X Drops Club: Daily Crypto Airdrops on OKX - OKX",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE44cVlaaGlZazRVU0dxSUNnWDdEZzZqZnc5b2JBb20tRWNfNExhUnNZQ0xDQnptTUZ1SWNqaGhyRUFPOG1KaEMwZGpiTFB6eVlrSnhFOGtMYVd2M1FBX0ZJSzUxOWVjUQ?oc=5",
-      "source": "news.google.com",
-      "status": "Dogrulanmamis haber / uygunluk kontrolu gerekli"
-    },
-    {
-      "title": "Saga Network Launches Game Publishing Arm Amid Airdrop Campaign - Decrypt",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUE9odE5RVmlHVE8xLVd4d2FDb3ZJb2VnXy1uQ1VLMVZvU0V4Smt1X0Y3a3FPcnhucVVBRzF2Tm1jS1VzQkl3X3F6a3NZTFh1YU9KcC0wd2NlRXg3MlNaWDlTbFVhZ2dpTm1EdGMtOXZtUEM2WUFxbEVnZ3dpYTlJaA?oc=5",
-      "source": "news.google.com",
-      "status": "Dogrulanmamis haber / uygunluk kontrolu gerekli"
+      "published": "2026-12-01T08:00:00+00:00",
+      "description": "🚀 Best upcoming Crypto Airdrops December 2026 Bitcoin Foundation",
+      "category": "yellow",
+      "category_tr": "Incelenmeli",
+      "reasons": [
+        "Ucretsiz katilim kosullari dogrulanmadi",
+        "Kampanya tarihi ve Turkiye uygunlugu kontrol edilmeli",
+        "Binance TR listeleme ve yatirma agi kontrol edilmeli"
+      ],
+      "status": "Dogrulanmamis haber",
+      "verified": false,
+      "free_confirmed": false,
+      "binance_tr_confirmed": false
     },
     {
       "title": "Big Upcoming Solana Airdrops in 2026 & How to Claim Them - Cryptonews",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBGNU9SS0FzUzJvbVZYTzZCakhjQ0kxdzlVSkxNUG5ET1BHa1pQRkI0ZzJYRjdQSjl1N1U5enp2VU1ITnFNZkJyMmV3T2hqeUJUNi1jcy02Znh2V0tLRVFabjhBN1Q?oc=5",
       "source": "news.google.com",
-      "status": "Dogrulanmamis haber / uygunluk kontrolu gerekli"
+      "published": "2026-11-29T08:00:00+00:00",
+      "description": "Big Upcoming Solana Airdrops in 2026 & How to Claim Them Cryptonews",
+      "category": "yellow",
+      "category_tr": "Incelenmeli",
+      "reasons": [
+        "Ucretsiz katilim kosullari dogrulanmadi",
+        "Kampanya tarihi ve Turkiye uygunlugu kontrol edilmeli",
+        "Binance TR listeleme ve yatirma agi kontrol edilmeli"
+      ],
+      "status": "Dogrulanmamis haber",
+      "verified": false,
+      "free_confirmed": false,
+      "binance_tr_confirmed": false
     },
     {
-      "title": "Free Tokens for Everyone: A Comprehensive Guide to Crypto Airdrops - Coinpedia",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOTQ4a2tYSnZzSzZtVGkxOUl0NW5VVWVKX2xUQi1rQjdzaXl0RWI5akh5aWxyZjdsT00xYTFQUXo3WDFRNkV4eXZkRk5vdjNvWG1Yd2FxWnZqWmVZS0N6UGo3bzFZakhwU3h6bG45V092THhKTk8xSmVRcFNqdXRNTkJpdDNyS3VobE1mS2VSemZRYUxKRHdfcnF6bWpNaVYwMG9WXzY4d9IBrAFBVV95cUxOdFpIalVjRXdadjBmYm9PU0lWVUpSMGYxZjJKdmNGUE9zcldlZjJ0T3hlZG9tMlRWRkVjaEhNeDhxUmtXMi1BdWU5Q0pqMGNNNVFlWHlpemppZ0M5VG1tSXR1Q3VSNFd4SjJtZFVVNWdMZFU0VVM4Ykx3LVZtN3JieWpmRkkxa0JGY1NiTHg4S3VlUlJQZ2NkNjlYRUpfSmlyazRuSllzYlppYTV5?oc=5",
+      "title": "Bitget Launches New AI Trading Airdrop With Up To 105 USDT In Anthropic Stock Tokens - CoinGape",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUW9ibF90ZUN3MEFfcl9uSlg5TVlLYWJHTEh5dFRLd2gzSi1WWXpyTFpCcWhCNWhIaThnYUk1eVN1cUpacGNTLVBJZVo4QXoyeVZUOTYzMjRIcndSd21jN0Rjemc0TGFxRWx4MmNhaWhPbU85T19ScFFzTGMzVW1QeHJsWGhwbEd2R2J3N0R6ejhYTXA2OTdpclhyZGs2c01BbDlodW03WW1xUQ?oc=5",
       "source": "news.google.com",
-      "status": "Dogrulanmamis haber / uygunluk kontrolu gerekli"
+      "published": "2026-11-19T08:00:00+00:00",
+      "description": "Bitget Launches New AI Trading Airdrop With Up To 105 USDT In Anthropic Stock Tokens CoinGape",
+      "category": "yellow",
+      "category_tr": "Incelenmeli",
+      "reasons": [
+        "Ucretsiz katilim kosullari dogrulanmadi",
+        "Kampanya tarihi ve Turkiye uygunlugu kontrol edilmeli",
+        "Binance TR listeleme ve yatirma agi kontrol edilmeli"
+      ],
+      "status": "Dogrulanmamis haber",
+      "verified": false,
+      "free_confirmed": false,
+      "binance_tr_confirmed": false
+    },
+    {
+      "title": "Extension to the USD1 Airdrop Campaign (2026-10-02) | Binance announcement,Binance news - Binance",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSHUzeEtFVzEwd2tmU2p6OWg3eDZ6Si1LZDUwRkh3NDlSTjlYS0s4YjNJY0hWNjlQQ0pWQ1JFVFdrT29KSGV2U29NVjVtb2ZQdEwybWxlOVUzQ05PZXNPcFNuWFFjWm9McUNqVzN1RGgyZ1VPdTBMeTROTERRRjRqc1AzTG5RTkpNUWhIemZMRkI?oc=5",
+      "source": "news.google.com",
+      "published": "2026-10-01T07:00:00+00:00",
+      "description": "Extension to the USD1 Airdrop Campaign (2026-10-02) | Binance announcement,Binance news Binance",
+      "category": "yellow",
+      "category_tr": "Incelenmeli",
+      "reasons": [
+        "Ucretsiz katilim kosullari dogrulanmadi",
+        "Kampanya tarihi ve Turkiye uygunlugu kontrol edilmeli",
+        "Binance TR listeleme ve yatirma agi kontrol edilmeli"
+      ],
+      "status": "Dogrulanmamis haber",
+      "verified": false,
+      "free_confirmed": false,
+      "binance_tr_confirmed": false
+    },
+    {
+      "title": "Upcoming Crypto Airdrops in 2026 - CryptoRank",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBROG9YdUQzZ09vWnd2amxfQ0pvU282TGp4b3htcXdhVTltSVQtWmN5S2dPeFAzb2RkX09CdVFSUGI2SGdSZmJobzJ0dFI1Qzd2MEdJOVNrdV81MERvWkExd1pVRElYcG9lUHhzcnlSVkl6TlhjOEww?oc=5",
+      "source": "news.google.com",
+      "published": "2026-09-24T13:31:20+00:00",
+      "description": "Upcoming Crypto Airdrops in 2026 CryptoRank",
+      "category": "yellow",
+      "category_tr": "Incelenmeli",
+      "reasons": [
+        "Ucretsiz katilim kosullari dogrulanmadi",
+        "Kampanya tarihi ve Turkiye uygunlugu kontrol edilmeli",
+        "Binance TR listeleme ve yatirma agi kontrol edilmeli"
+      ],
+      "status": "Dogrulanmamis haber",
+      "verified": false,
+      "free_confirmed": false,
+      "binance_tr_confirmed": false
+    },
+    {
+      "title": "Zoomex Launches 10 ETH Airdrop, Allocating 7 ETH to Futures Trading Rewards - BeInCrypto",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB5OEMtcjcySWVMVWJ5Ri1vTkJIaHZwYnR0dmEyWlYyUjZpN3BoaTVsb1ByTVQ1M2c5dUJwU1luX05qMlQ5Y0pQVWFJc1I0RmkwdHhfbTY0V1FLb1R1QXhobnREV1RCd3REYXlaLXZHeDZUb2xhQUJSVA?oc=5",
+      "source": "news.google.com",
+      "published": "2026-09-08T07:00:00+00:00",
+      "description": "Zoomex Launches 10 ETH Airdrop, Allocating 7 ETH to Futures Trading Rewards BeInCrypto",
+      "category": "red",
+      "category_tr": "Uygun degil",
+      "reasons": [
+        "Para yatirma, staking veya riskli islem sarti olabilir"
+      ],
+      "status": "Dogrulanmamis haber",
+      "verified": false,
+      "free_confirmed": false,
+      "binance_tr_confirmed": false
+    },
+    {
+      "title": "Extension to the USD1 Airdrop Campaign (2026-09-04) - Binance",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVXJHRlZDeDlHd3o0RkRzenoxaXdjX2Q0TDdjTWJ4b3BlLXJabnZXRUdzYXRsbk9aUHptbG8zZ0FERl9Pc2hQWVpXaTVZMGV1MlFuelFyTmhZTEtxbEN0dkE1Z3NvNWFQenVCNmxSd2pHckpjb1hEd2tiOWkwc2JOVm5JSnhxY3lnODdPa2lkOVY?oc=5",
+      "source": "news.google.com",
+      "published": "2026-09-02T07:00:00+00:00",
+      "description": "Extension to the USD1 Airdrop Campaign (2026-09-04) Binance",
+      "category": "yellow",
+      "category_tr": "Incelenmeli",
+      "reasons": [
+        "Ucretsiz katilim kosullari dogrulanmadi",
+        "Kampanya tarihi ve Turkiye uygunlugu kontrol edilmeli",
+        "Binance TR listeleme ve yatirma agi kontrol edilmeli"
+      ],
+      "status": "Dogrulanmamis haber",
+      "verified": false,
+      "free_confirmed": false,
+      "binance_tr_confirmed": false
+    },
+    {
+      "title": "1 Million XRP Reward: Binance Announces Four More Weeks of RLUSD Airdrop - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVEN0QXptanNkZHdIc2ZmdXo0TUFNM3F5T0prTFpGUDQ0X2F0cjBHVUJPanVJUXhrU2E5SVl3blhiWWRIYTdZLWdnS0d3QURMcEJxNWVudmNqX1JYT01veEVmU1FfMXBSNUpjOGU5YVdsYk9HTEY2NUtVRTQwblJJRFA2eHUzbnVNSDB0ODJPZXM1RzBUU3FXRDJVU3VaYjFaa01rUURmUUM1QTVkdElLeFNXXzdvUlkteUEzbHdlTktwNm43d3pydA?oc=5",
+      "source": "news.google.com",
+      "published": "2026-08-16T07:00:00+00:00",
+      "description": "1 Million XRP Reward: Binance Announces Four More Weeks of RLUSD Airdrop TradingView",
+      "category": "yellow",
+      "category_tr": "Incelenmeli",
+      "reasons": [
+        "Ucretsiz katilim kosullari dogrulanmadi",
+        "Kampanya tarihi ve Turkiye uygunlugu kontrol edilmeli",
+        "Binance TR listeleme ve yatirma agi kontrol edilmeli"
+      ],
+      "status": "Dogrulanmamis haber",
+      "verified": false,
+      "free_confirmed": false,
+      "binance_tr_confirmed": false
+    },
+    {
+      "title": "One of the Biggest Airdrops in Recent Times: Sweep Airdrop - Binance",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1XX2xvR1BEYXJST0RmV01IQk5pTVVIcEFNZzJuX0lRbkZ2WGFJUXpmSGpDX1RTbkdfallXODhkTGRid2JOSDFVM295SExjRE1jZ3FmXzRCYUJGTU9BZmJnUHBpcEU?oc=5",
+      "source": "news.google.com",
+      "published": "2026-08-13T07:00:00+00:00",
+      "description": "One of the Biggest Airdrops in Recent Times: Sweep Airdrop Binance",
+      "category": "yellow",
+      "category_tr": "Incelenmeli",
+      "reasons": [
+        "Ucretsiz katilim kosullari dogrulanmadi",
+        "Kampanya tarihi ve Turkiye uygunlugu kontrol edilmeli",
+        "Binance TR listeleme ve yatirma agi kontrol edilmeli"
+      ],
+      "status": "Dogrulanmamis haber",
+      "verified": false,
+      "free_confirmed": false,
+      "binance_tr_confirmed": false
+    },
+    {
+      "title": "Extension to the USD1 Airdrop Campaign (2026-08-07) - Binance",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORDFEclUzVlJuOWI5X0NvUUNyWWZrNGRROTcyOHdOeWd2b2l0NHpoektBd1NjbVJ2Z0p3NzZETFhMeDg5M0tFS1loTFc0S2hjTkVEb0EtMXdPVE81TkNQNjBlMnVQUmlpWEtoVmZ2Mm9uUGZ4SFZ5Y085d0hjLXR2eXMydkRrNE1RRmJCOHpKUlU?oc=5",
+      "source": "news.google.com",
+      "published": "2026-08-07T07:00:00+00:00",
+      "description": "Extension to the USD1 Airdrop Campaign (2026-08-07) Binance",
+      "category": "yellow",
+      "category_tr": "Incelenmeli",
+      "reasons": [
+        "Ucretsiz katilim kosullari dogrulanmadi",
+        "Kampanya tarihi ve Turkiye uygunlugu kontrol edilmeli",
+        "Binance TR listeleme ve yatirma agi kontrol edilmeli"
+      ],
+      "status": "Dogrulanmamis haber",
+      "verified": false,
+      "free_confirmed": false,
+      "binance_tr_confirmed": false
+    },
+    {
+      "title": "Margex Unveils $2.7M Bitcoin Airdrop Campaign With \"Never Sell — But Trade\" Initiative - Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQmVSRzBaVDc3YVpXUjJCZ2lqbk5aeEl6Qk0tQ1U3R2E1di13NWxpazdjYi1kVFNqZGdidVZmZTJiTFVlM2lsa19DdnNVQ1QyclRqRDFOSk5GazVJbmtWSlNtNnZmMWRvSHpFa1VmMkRERVFlY1JQdUFuU3NOY0JjS2d0UEl1clpJTUpFVUtRUU5TaGVxQ1NxU1huVEhIaHJqZ0Q5WllyN0pidUptaTVpTjJDX3g?oc=5",
+      "source": "news.google.com",
+      "published": "2026-07-27T07:00:00+00:00",
+      "description": "Margex Unveils $2.7M Bitcoin Airdrop Campaign With \"Never Sell — But Trade\" Initiative Benzinga",
+      "category": "yellow",
+      "category_tr": "Incelenmeli",
+      "reasons": [
+        "Ucretsiz katilim kosullari dogrulanmadi",
+        "Kampanya tarihi ve Turkiye uygunlugu kontrol edilmeli",
+        "Binance TR listeleme ve yatirma agi kontrol edilmeli"
+      ],
+      "status": "Dogrulanmamis haber",
+      "verified": false,
+      "free_confirmed": false,
+      "binance_tr_confirmed": false
+    },
+    {
+      "title": "X Drops Club: Daily Crypto Airdrops on OKX - OKX",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE44cVlaaGlZazRVU0dxSUNnWDdEZzZqZnc5b2JBb20tRWNfNExhUnNZQ0xDQnptTUZ1SWNqaGhyRUFPOG1KaEMwZGpiTFB6eVlrSnhFOGtMYVd2M1FBX0ZJSzUxOWVjUQ?oc=5",
+      "source": "news.google.com",
+      "published": "2026-07-16T07:00:00+00:00",
+      "description": "X Drops Club: Daily Crypto Airdrops on OKX OKX",
+      "category": "yellow",
+      "category_tr": "Incelenmeli",
+      "reasons": [
+        "Ucretsiz katilim kosullari dogrulanmadi",
+        "Kampanya tarihi ve Turkiye uygunlugu kontrol edilmeli",
+        "Binance TR listeleme ve yatirma agi kontrol edilmeli"
+      ],
+      "status": "Dogrulanmamis haber",
+      "verified": false,
+      "free_confirmed": false,
+      "binance_tr_confirmed": false
+    },
+    {
+      "title": "Ansem Airdrops $7M of $ANSEM Memecoin in Bid to Reach 1M Holders - The Defiant",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTGV5bERUZXRjOE82VEtrQWFGVkdXTHpfaTctbmg4YnMyQXU3WU1LRldJZXJYOUZIMkEwSDhLV3QwbWVMMmIzdXZqUEZlQjZFZWxITkdQWUw5Skl3Q01pRDZRelV2QVN2MmljYzhDM2tFMUcyQlVQeFVpX05MX0s2VWRMUndRVnZqWjNjV1ZsTDZuZ0xOdkRMcVppeVVibzdfQnc?oc=5",
+      "source": "news.google.com",
+      "published": "2026-06-29T07:00:00+00:00",
+      "description": "Ansem Airdrops $7M of $ANSEM Memecoin in Bid to Reach 1M Holders The Defiant",
+      "category": "yellow",
+      "category_tr": "Incelenmeli",
+      "reasons": [
+        "Ucretsiz katilim kosullari dogrulanmadi",
+        "Kampanya tarihi ve Turkiye uygunlugu kontrol edilmeli",
+        "Binance TR listeleme ve yatirma agi kontrol edilmeli"
+      ],
+      "status": "Dogrulanmamis haber",
+      "verified": false,
+      "free_confirmed": false,
+      "binance_tr_confirmed": false
+    },
+    {
+      "title": "Top 11 Best Crypto Airdrops to Join in 2026 - 99Bitcoins",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBRR0VkZnNoZ0t6bUR6WEQzVWNHay1aU2hZUDZVVlhEUWFiUkVZQVpVWGxoS3BvYWFSNzd1MF9tdkRSWmtycEVDdFZpMG9feEljWXBtQW9SZkx4WVFkZVJWejl2N1l4ZTRFZmQ4?oc=5",
+      "source": "news.google.com",
+      "published": "2026-06-19T07:00:00+00:00",
+      "description": "Top 11 Best Crypto Airdrops to Join in 2026 99Bitcoins",
+      "category": "yellow",
+      "category_tr": "Incelenmeli",
+      "reasons": [
+        "Ucretsiz katilim kosullari dogrulanmadi",
+        "Kampanya tarihi ve Turkiye uygunlugu kontrol edilmeli",
+        "Binance TR listeleme ve yatirma agi kontrol edilmeli"
+      ],
+      "status": "Dogrulanmamis haber",
+      "verified": false,
+      "free_confirmed": false,
+      "binance_tr_confirmed": false
+    },
+    {
+      "title": "Top 10 Telegram Channels for Airdrops in 2026 - Incrypted",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1xTEZaNFdJWWZMUlA1cmdIZFhtQUMtcG5iT2pIOTVKZUlfZ3RSc1NzRkpqY2szWU9hdkZHZzY4c085cjRVVHpxZGZWaEVKQWdpemdGczJaS2UtQnRXWmZXaWRRWlc1U3c?oc=5",
+      "source": "news.google.com",
+      "published": "2026-06-15T07:00:00+00:00",
+      "description": "Top 10 Telegram Channels for Airdrops in 2026 Incrypted",
+      "category": "yellow",
+      "category_tr": "Incelenmeli",
+      "reasons": [
+        "Ucretsiz katilim kosullari dogrulanmadi",
+        "Kampanya tarihi ve Turkiye uygunlugu kontrol edilmeli",
+        "Binance TR listeleme ve yatirma agi kontrol edilmeli"
+      ],
+      "status": "Dogrulanmamis haber",
+      "verified": false,
+      "free_confirmed": false,
+      "binance_tr_confirmed": false
+    },
+    {
+      "title": "OpenClaw GitHub phishing scam uses fake $5,000 token airdrops gain wallet access - CoinDesk",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeFBuaUhvajF2V05JbkFibmlERUJWaHRJVjhQa29DcVlIWkJGQjMtSEJKSTN5QnQtVjE5Skppa01zVzhjclBGNTRxc2VZcmw5MDNadGdEV3B1dzlORWVBYnRDMTBIOXgtdng2VG9uZEM3eFFiYmdrSW0xMDJBWDB4Zmp6Tm55aTVkYUd2M3VXaUM5NkFFOEpKY2NZUnBzc3hETjNPNnNTOERjZ2N4bUFEb29RQnYtWjB3TzBjeGZyVQ?oc=5",
+      "source": "news.google.com",
+      "published": "2026-03-19T07:00:00+00:00",
+      "description": "OpenClaw GitHub phishing scam uses fake $5,000 token airdrops gain wallet access CoinDesk",
+      "category": "yellow",
+      "category_tr": "Incelenmeli",
+      "reasons": [
+        "Ucretsiz katilim kosullari dogrulanmadi",
+        "Kampanya tarihi ve Turkiye uygunlugu kontrol edilmeli",
+        "Binance TR listeleme ve yatirma agi kontrol edilmeli"
+      ],
+      "status": "Dogrulanmamis haber",
+      "verified": false,
+      "free_confirmed": false,
+      "binance_tr_confirmed": false
+    },
+    {
+      "title": "March Super Airdrop: $50,000 USDT Allocation For Grabs, Complete Tasks & Farm Points - Binance",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeG12MW5ua19GR1R1UGx3alZUM2MyRF9hZjVrS08wRGNhWEU2aUlPaUMtT1AxYTh4dEZILWV5ZDlJN01DQmVDaEtpYWlYNUttem9Tc1FpY3ZtZzJYTVBQRkJnbUNMcHU3UndrdmVub1IzS2praW9QWkRSRkpuVkFyS0dQQUlfN3JzbTdtY1kteEw?oc=5",
+      "source": "news.google.com",
+      "published": "2026-03-01T08:00:00+00:00",
+      "description": "March Super Airdrop: $50,000 USDT Allocation For Grabs, Complete Tasks & Farm Points Binance",
+      "category": "yellow",
+      "category_tr": "Incelenmeli",
+      "reasons": [
+        "Ucretsiz katilim kosullari dogrulanmadi",
+        "Kampanya tarihi ve Turkiye uygunlugu kontrol edilmeli",
+        "Binance TR listeleme ve yatirma agi kontrol edilmeli"
+      ],
+      "status": "Dogrulanmamis haber",
+      "verified": false,
+      "free_confirmed": false,
+      "binance_tr_confirmed": false
+    },
+    {
+      "title": "Crypto Airdrop Guide 2025: Safely Claim Free Crypto Rewards - OKX",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9xbmtYRHpZWURJWHJlV1R4eHJQcmhuTXFaOThuQTRjcXE5a1N6S2Rac25xalJGMHR2S05GZklhYU5xejViSUxlTFVuQWdGRm5Yc082WmZSdEFOWUhqTnZBcFpSZjVLZ3kwaVVWcE9ZQWs?oc=5",
+      "source": "news.google.com",
+      "published": "2025-12-03T08:00:00+00:00",
+      "description": "Crypto Airdrop Guide 2025: Safely Claim Free Crypto Rewards OKX",
+      "category": "yellow",
+      "category_tr": "Incelenmeli",
+      "reasons": [
+        "Ucretsiz katilim kosullari dogrulanmadi",
+        "Kampanya tarihi ve Turkiye uygunlugu kontrol edilmeli",
+        "Binance TR listeleme ve yatirma agi kontrol edilmeli"
+      ],
+      "status": "Dogrulanmamis haber",
+      "verified": false,
+      "free_confirmed": false,
+      "binance_tr_confirmed": false
+    },
+    {
+      "title": "OKX X Drops Club Guide: How to Earn Crypto Airdrops - OKX",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBkeEctOWZBYWxjanEzS3lFTjF6SzFPWjJiNVpyckdDNVNLbVJGZEs3Rjk0a2k0dVlYMUNWRHBXd1Rka1NNbWtNN3lEVXdaYjZuQlNEMFZUdWl6VHkxWjlUeV9NcXVQQzdxdkJDTkZn?oc=5",
+      "source": "news.google.com",
+      "published": "2025-12-01T08:00:00+00:00",
+      "description": "OKX X Drops Club Guide: How to Earn Crypto Airdrops OKX",
+      "category": "yellow",
+      "category_tr": "Incelenmeli",
+      "reasons": [
+        "Ucretsiz katilim kosullari dogrulanmadi",
+        "Kampanya tarihi ve Turkiye uygunlugu kontrol edilmeli",
+        "Binance TR listeleme ve yatirma agi kontrol edilmeli"
+      ],
+      "status": "Dogrulanmamis haber",
+      "verified": false,
+      "free_confirmed": false,
+      "binance_tr_confirmed": false
+    },
+    {
+      "title": "How does airdrops work - OKX",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5kRndSRE1yUFpSMEsxeGkxeWNwdlN0Q3ZYdmxZX21wcXlHSVhmSkYtY0xJN0MzU05MbEs2dF83aHRSel9iNmZ3dFU0ak9YMDBoRC0wam1iSzNtblhTMl9yZXoteVZGQQ?oc=5",
+      "source": "news.google.com",
+      "published": "2025-12-01T08:00:00+00:00",
+      "description": "How does airdrops work OKX",
+      "category": "yellow",
+      "category_tr": "Incelenmeli",
+      "reasons": [
+        "Ucretsiz katilim kosullari dogrulanmadi",
+        "Kampanya tarihi ve Turkiye uygunlugu kontrol edilmeli",
+        "Binance TR listeleme ve yatirma agi kontrol edilmeli"
+      ],
+      "status": "Dogrulanmamis haber",
+      "verified": false,
+      "free_confirmed": false,
+      "binance_tr_confirmed": false
+    },
+    {
+      "title": "What is Crypto Airdrops and How to Participate Safely - OKX",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9QYlY1LWtzMV93SXNQd3ZrYUl2V1RGS2tnQmo3QTJmMHdtczBqcDhxNzZYd1QtYTJtZmFLVU1aYTdFZWNGTnB6Nm5DYTlRblg2dHBuMnhMaDJxMFo0bmpwR3RiQQ?oc=5",
+      "source": "news.google.com",
+      "published": "2025-10-30T07:00:00+00:00",
+      "description": "What is Crypto Airdrops and How to Participate Safely OKX",
+      "category": "yellow",
+      "category_tr": "Incelenmeli",
+      "reasons": [
+        "Ucretsiz katilim kosullari dogrulanmadi",
+        "Kampanya tarihi ve Turkiye uygunlugu kontrol edilmeli",
+        "Binance TR listeleme ve yatirma agi kontrol edilmeli"
+      ],
+      "status": "Dogrulanmamis haber",
+      "verified": false,
+      "free_confirmed": false,
+      "binance_tr_confirmed": false
+    },
+    {
+      "title": "How to Earn Airdrop LIGHT Points: Unlock Rewards with These Proven Strategies - OKX",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9KTFE3UjRkZjVMRDMzUFpWaUVqTk1KVjJmYzJwcUVFR2k2cHRZQkdkLVgwVV81NHgwRGpCTFQ1R0k1QmV4MWVNWG1aTlAyNHJHY1QwbFFYVmJ0RVVscFYzVGt0M0VXdDlxcWRj?oc=5",
+      "source": "news.google.com",
+      "published": "2025-10-26T07:00:00+00:00",
+      "description": "How to Earn Airdrop LIGHT Points: Unlock Rewards with These Proven Strategies OKX",
+      "category": "yellow",
+      "category_tr": "Incelenmeli",
+      "reasons": [
+        "Ucretsiz katilim kosullari dogrulanmadi",
+        "Kampanya tarihi ve Turkiye uygunlugu kontrol edilmeli",
+        "Binance TR listeleme ve yatirma agi kontrol edilmeli"
+      ],
+      "status": "Dogrulanmamis haber",
+      "verified": false,
+      "free_confirmed": false,
+      "binance_tr_confirmed": false
     },
     {
       "title": "Hyperliquid competitor attracts $100m in deposits as airdrop hunters pile in - dlnews.com",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZEFwSHJ3RjJwSW9rU1ZvZk9qel8zd0tic1c0S2VxV0dwMFpkc2ZqZGV6MDFnZUprR0dkQ25yNkJ3UE9GeUQzblA4cERRX3FpTTBUUmNDUkZWbHNieGZ3QVBBV0dMWm9NeVBQMGFjQVNVVlFjS2xjeG9hX2xMWHI5d0JQN2p5bjJfWkNpQmRtcmExbW5HUm9pWDhFUU5QQQ?oc=5",
       "source": "news.google.com",
-      "status": "Dogrulanmamis haber / uygunluk kontrolu gerekli"
+      "published": "2025-07-25T07:00:00+00:00",
+      "description": "Hyperliquid competitor attracts $100m in deposits as airdrop hunters pile in dlnews.com",
+      "category": "yellow",
+      "category_tr": "Incelenmeli",
+      "reasons": [
+        "Ucretsiz katilim kosullari dogrulanmadi",
+        "Kampanya tarihi ve Turkiye uygunlugu kontrol edilmeli",
+        "Binance TR listeleme ve yatirma agi kontrol edilmeli"
+      ],
+      "status": "Dogrulanmamis haber",
+      "verified": false,
+      "free_confirmed": false,
+      "binance_tr_confirmed": false
     },
     {
-      "title": "PIXEL Token Launch 'Very Close' as Pixels Game Sets Play-to-Airdrop End - Decrypt",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNd29ieDN4RWV3NW1FaU1YaDVzWTJOZndtWTFIdUFYLXhUbHhrem1HMlU3akU5eXhIUlVjWnItQVI3T19uUHh1ekNIajJKVXQxOFFzaEt4cFJlb3JVOC00WExWRk40Y25PZ3R5QXhQRUFCMmtuMjVJdXJFeDJ1QTNDRw?oc=5",
+      "title": "DIN Airdrop Guide: How to Participate and Claim DIN Airdrop - CoinMarketCap",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSmJqMlhEaHV0enpmY282S2haS0xwcWhqdnJVTTlEMFRVX01acnVldTlZR3NiNllfUTM1cmFVdk5NYjQwOGZoWC10d1JBWGhuV0RCaEZTT2ZLQ2tkbzhPb3VfdGFjVnE3TDgxWkRHa3NNMWtXRVJUVGZ5U251ZURuaDI3OVllTFVPbVhYZlJZdzU2SlQzd0NQTENCZ0oxZnh0Y2c?oc=5",
       "source": "news.google.com",
-      "status": "Dogrulanmamis haber / uygunluk kontrolu gerekli"
+      "published": "2025-02-17T08:00:00+00:00",
+      "description": "DIN Airdrop Guide: How to Participate and Claim DIN Airdrop CoinMarketCap",
+      "category": "yellow",
+      "category_tr": "Incelenmeli",
+      "reasons": [
+        "Ucretsiz katilim kosullari dogrulanmadi",
+        "Kampanya tarihi ve Turkiye uygunlugu kontrol edilmeli",
+        "Binance TR listeleme ve yatirma agi kontrol edilmeli"
+      ],
+      "status": "Dogrulanmamis haber",
+      "verified": false,
+      "free_confirmed": false,
+      "binance_tr_confirmed": false
     },
     {
-      "title": "How to Make the Most of the 'Nifty Island' Play-to-Airdrop Campaign - Decrypt",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9XNDA1X1cyRDlERmNvc3VpRVdDeDgySFR2RTZtVUdSY2p1RndjdTBoUHdwdnZySGMzVDJVU0hWcExrM3BPTVUyX05WSXJIR0ZmZ3pKd0JrT3FVcTNzN3B6YldGMG9hemNQdkp3OFBUZUg4ejExMC1ONkRTZmF6ZzA?oc=5",
+      "title": "About SOLV Exclusive Airdrop Campaign - OKX",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9PUkFDYXZQa0czWnl1bG9RS0ZqUHFfSnRjMlNBcEtBRVVVY29jMzRDQmxlcjVBRlpoVU82XzJYZk51czFvZWZrMzZJYXMzM0FoUGRMc1VYTmZjMVE3MEVZVWc0NmJoLWNfc1NOTkVHaw?oc=5",
       "source": "news.google.com",
-      "status": "Dogrulanmamis haber / uygunluk kontrolu gerekli"
+      "published": "2025-01-21T08:00:00+00:00",
+      "description": "About SOLV Exclusive Airdrop Campaign OKX",
+      "category": "yellow",
+      "category_tr": "Incelenmeli",
+      "reasons": [
+        "Ucretsiz katilim kosullari dogrulanmadi",
+        "Kampanya tarihi ve Turkiye uygunlugu kontrol edilmeli",
+        "Binance TR listeleme ve yatirma agi kontrol edilmeli"
+      ],
+      "status": "Dogrulanmamis haber",
+      "verified": false,
+      "free_confirmed": false,
+      "binance_tr_confirmed": false
     },
     {
-      "title": "‘Pixels’ Game Gives Out NFTs, Ronin Tokens Ahead of Airdrop - Decrypt",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTk5HSjRObXJtejlGT19Iamc0VHNZTlZyYzF6M0xibWM2RjBOQzhuRUpibnVNRUdyQkRDbkJrbU05YmdXNUJ2ZWpWN1B0bU9KWXFLNXJ2SG1PWHlUNXZ1dWl0ZTBmWkYwZ3pmUmJDd1dRNGx5d29LM1pfLWk0M2R2RUdXalphQQ?oc=5",
+      "title": "Crypto airdrop: the best yield opportunities of the ZKsync Ignite campaign - Binance",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5pTTlCMFA4TVFwZlVzRGNWaVBHeENGOWhiYlpmMVR1SXRxTHUzUzJicTRqXzJ4YTNiUFFsYVVRbGt2RmdaWGIzRGZkNDI5RGtuRnU5blhzM2wyckhHbTFjVWpiYw?oc=5",
       "source": "news.google.com",
-      "status": "Dogrulanmamis haber / uygunluk kontrolu gerekli"
+      "published": "2025-01-19T08:00:00+00:00",
+      "description": "Crypto airdrop: the best yield opportunities of the ZKsync Ignite campaign Binance",
+      "category": "yellow",
+      "category_tr": "Incelenmeli",
+      "reasons": [
+        "Ucretsiz katilim kosullari dogrulanmadi",
+        "Kampanya tarihi ve Turkiye uygunlugu kontrol edilmeli",
+        "Binance TR listeleme ve yatirma agi kontrol edilmeli"
+      ],
+      "status": "Dogrulanmamis haber",
+      "verified": false,
+      "free_confirmed": false,
+      "binance_tr_confirmed": false
     },
     {
-      "title": "Security PSA: Airdrop Phishing Campaign - Coinbase",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5vbG5lV1VfUG9XUWdocHprMS1CUm03cUJMUmdYRlhRUVpGRzJsX2I5aXZpdVNPc3pOUTdYN2hGTGpBbkpuSWJSOGFla3JhRFpZQWFuTVJXQm90dE9mNXdOSV8xNmY3eFNuYVI4czNuZURvMlluTFpF?oc=5",
+      "title": "Best Crypto Airdrops for 2024 - Binance",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE95ZHBFcW5BYnZlSWhIYnptYndqNmlMbU9HM19NREwySTNXOTg3YWFGVmpGd21QdVFrb2gxNDN2cXVPQXRPZ0twZEpZV2lPcktVd3hlMUFSSnUzZUJtd1lGS3Uwbw?oc=5",
       "source": "news.google.com",
-      "status": "Dogrulanmamis haber / uygunluk kontrolu gerekli"
+      "published": "2024-09-20T07:00:00+00:00",
+      "description": "Best Crypto Airdrops for 2024 Binance",
+      "category": "yellow",
+      "category_tr": "Incelenmeli",
+      "reasons": [
+        "Ucretsiz katilim kosullari dogrulanmadi",
+        "Kampanya tarihi ve Turkiye uygunlugu kontrol edilmeli",
+        "Binance TR listeleme ve yatirma agi kontrol edilmeli"
+      ],
+      "status": "Dogrulanmamis haber",
+      "verified": false,
+      "free_confirmed": false,
+      "binance_tr_confirmed": false
     },
     {
-      "title": "Portal Airdrop Begins as Ethereum Gaming Token Hits $425 Million Market Cap - Decrypt",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQd29pS0lGR1oxdEZnZmVqNzE2N1BhbUJhb2o2MHJ5V05OUEJ2UFRXaTg3WG9zU2lianJiY2plMndZRzBhbWFRMG41ZUtiYUJDcVVtbWlUTHU0WFdZVTk4TDBuMzNsajlpM3pmRlRHUE1EZWQybUhfVWd3d0JUd3RWbGlqUndqTkVSU1RKQlhn?oc=5",
+      "title": "'Moonray' Begins Play-to-Airdrop Push Alongside Epic Games Store Launch - Decrypt",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNb2FBMzFnUklCalJsMTUxanFrQkhGZWxUN2g2cE1KNWJRMzVnUmpXU1JZNXpTLU5KOEZ1Q1d1eG5SRVhYNWI2ekRRZ2F6VndQZll0VktPWTMzQ2xkY1VJOXU5aF9HRWQ4RnA5X09JeEh2QTZNWmxoWGxMYmpTR2gycWRWa1laaWpn?oc=5",
       "source": "news.google.com",
-      "status": "Dogrulanmamis haber / uygunluk kontrolu gerekli"
+      "published": "2024-07-01T07:00:00+00:00",
+      "description": "'Moonray' Begins Play-to-Airdrop Push Alongside Epic Games Store Launch Decrypt",
+      "category": "yellow",
+      "category_tr": "Incelenmeli",
+      "reasons": [
+        "Ucretsiz katilim kosullari dogrulanmadi",
+        "Kampanya tarihi ve Turkiye uygunlugu kontrol edilmeli",
+        "Binance TR listeleme ve yatirma agi kontrol edilmeli"
+      ],
+      "status": "Dogrulanmamis haber",
+      "verified": false,
+      "free_confirmed": false,
+      "binance_tr_confirmed": false
     },
     {
       "title": "Join the OMNI Airdrop Simply By Growing Your CRO Holdings - Crypto.com",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBQNUVWd1FMMWY0TmgzUVBaSEFvTXljck9CenZsOVlyVFEybk9ndEVidHNpZXBIYl93ak85TldSSVN2NVItSU0yRXFXV2tMNUVLSVNQT0JoakIyczJFNlIw?oc=5",
       "source": "news.google.com",
-      "status": "Dogrulanmamis haber / uygunluk kontrolu gerekli"
+      "published": "2024-04-12T07:00:00+00:00",
+      "description": "Join the OMNI Airdrop Simply By Growing Your CRO Holdings Crypto.com",
+      "category": "yellow",
+      "category_tr": "Incelenmeli",
+      "reasons": [
+        "Ucretsiz katilim kosullari dogrulanmadi",
+        "Kampanya tarihi ve Turkiye uygunlugu kontrol edilmeli",
+        "Binance TR listeleme ve yatirma agi kontrol edilmeli"
+      ],
+      "status": "Dogrulanmamis haber",
+      "verified": false,
+      "free_confirmed": false,
+      "binance_tr_confirmed": false
+    },
+    {
+      "title": "Satoshi Protocol: First CDP on Bitcoin Layer2, 500k OSHI Airdrop with Binance wallet and BEVM - The Defiant",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSDJEaGd0SE0wUG0xd3V2am5OMDdnOTdlVDRCR256aU85RDN6Q3dCdTVHY1dyTzVHZDNMRmJKakZoLVNiRWtneDJRRERHSGozUWtYTkFrNUtKZDFNM2puOFhVZi1wNlA1OFRvSnY2SHVPdmVXX3lqRFlFT1V6UzV6NnZLNGdHQmhwLWg2QmRRX3NYS0ROc2tqVnBKNC11eWtXVjBiUHZnaU9xcHZrMTdHd3RCVWtUSGIyc0ZiUEVEVlFIOFM5STRpRzc3S24tQQ?oc=5",
+      "source": "news.google.com",
+      "published": "2024-04-10T07:00:00+00:00",
+      "description": "Satoshi Protocol: First CDP on Bitcoin Layer2, 500k OSHI Airdrop with Binance wallet and BEVM The Defiant",
+      "category": "yellow",
+      "category_tr": "Incelenmeli",
+      "reasons": [
+        "Ucretsiz katilim kosullari dogrulanmadi",
+        "Kampanya tarihi ve Turkiye uygunlugu kontrol edilmeli",
+        "Binance TR listeleme ve yatirma agi kontrol edilmeli"
+      ],
+      "status": "Dogrulanmamis haber",
+      "verified": false,
+      "free_confirmed": false,
+      "binance_tr_confirmed": false
+    },
+    {
+      "title": "💵 $85.000 Airdrop Binance Web3 Wallet 🚀 - Binance",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5sWkhJbVVYdTZjYkU0MkMzOHk0ZDNWbDIxNExsdVZodjBjMGRnbTZoM19LTmxqbFExSkVwRGViX3FncU5ZQmkzZ1g0eTVkU25XcXlEaFBkRl9HVEhDS0xFeEttMldLdw?oc=5",
+      "source": "news.google.com",
+      "published": "2024-03-21T07:00:00+00:00",
+      "description": "💵 $85.000 Airdrop Binance Web3 Wallet 🚀 Binance",
+      "category": "yellow",
+      "category_tr": "Incelenmeli",
+      "reasons": [
+        "Ucretsiz katilim kosullari dogrulanmadi",
+        "Kampanya tarihi ve Turkiye uygunlugu kontrol edilmeli",
+        "Binance TR listeleme ve yatirma agi kontrol edilmeli"
+      ],
+      "status": "Dogrulanmamis haber",
+      "verified": false,
+      "free_confirmed": false,
+      "binance_tr_confirmed": false
+    },
+    {
+      "title": "Saga Network Launches Game Publishing Arm Amid Airdrop Campaign - Decrypt",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUE9odE5RVmlHVE8xLVd4d2FDb3ZJb2VnXy1uQ1VLMVZvU0V4Smt1X0Y3a3FPcnhucVVBRzF2Tm1jS1VzQkl3X3F6a3NZTFh1YU9KcC0wd2NlRXg3MlNaWDlTbFVhZ2dpTm1EdGMtOXZtUEM2WUFxbEVnZ3dpYTlJaA?oc=5",
+      "source": "news.google.com",
+      "published": "2024-03-19T07:00:00+00:00",
+      "description": "Saga Network Launches Game Publishing Arm Amid Airdrop Campaign Decrypt",
+      "category": "yellow",
+      "category_tr": "Incelenmeli",
+      "reasons": [
+        "Ucretsiz katilim kosullari dogrulanmadi",
+        "Kampanya tarihi ve Turkiye uygunlugu kontrol edilmeli",
+        "Binance TR listeleme ve yatirma agi kontrol edilmeli"
+      ],
+      "status": "Dogrulanmamis haber",
+      "verified": false,
+      "free_confirmed": false,
+      "binance_tr_confirmed": false
+    },
+    {
+      "title": "Top 5 crypto airdrops to watch in 2024: Free tokens that will be distributed to holders this year - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOX185d0lsZFVOZE5heW5TWG9nWFcxWi1uS1dMNU13SGJrTE9VLXF1QzROVl9YRFgwSHhoS2otUk8wVURfM202cUl4bXUwVFltMWJ1emlXbVQwSkVuRFc1Z1VONDd3Q0xReUpkWC1zZGFMYk5oczJlckJ2Z3BFTFZPbTQ0N1FUeFNmc0JRV3dlaXpPMjRacmo3UGYzZTFadGxROVJLS01abUxYR2U3VVRhc0x0QjV4cnNQcXNKUEs2VUhPMzZaT2NkM1kxcFVnVDJHcWFWMmxDM2ZHdXFzRmpBbEhOTS0tZkRMdWw5azdCRHlwX0lSeC1yVHVLV2diV1BPV19XNU9MT3Rxd2pPcTNB0gGUAkFVX3lxTE50M3ZJVXdZUEYwV3dlVVh1bE00RHYyd0FCRThFWm53Q2FPRnlRMTg4R0dWT0lZYW80cXZjY3d0VmdZX1hHMlpaeGh6c0hzRlZfNTZLUkt5eVZzQVdyNTZVaTJ4NXR2bm15QzhhckYtSUlwLU4ySTA0S3dvMFpma2NldDZDLXVoekwtdDU5SW1qX05qTXh2Rmd2aVRmQUhJRkg2aFFNbjZ4TTZzckRveTNEYWE3YXBLT1p2OGR0NkYxYnBJaXdGb0I1LURKNVRrS2Q3QkVPeXdraHZWSkVpQVpGWlZrZ2FjZk9vZ1g0TDNVUWJnc2V6WmlaOF8yd3c5U3g2cnIzMGNlbTVJb1RLNWF4OWw0aw?oc=5",
+      "source": "news.google.com",
+      "published": "2024-03-12T07:00:00+00:00",
+      "description": "Top 5 crypto airdrops to watch in 2024: Free tokens that will be distributed to holders this year The Times of India",
+      "category": "yellow",
+      "category_tr": "Incelenmeli",
+      "reasons": [
+        "Ucretsiz katilim kosullari dogrulanmadi",
+        "Kampanya tarihi ve Turkiye uygunlugu kontrol edilmeli",
+        "Binance TR listeleme ve yatirma agi kontrol edilmeli"
+      ],
+      "status": "Dogrulanmamis haber",
+      "verified": false,
+      "free_confirmed": false,
+      "binance_tr_confirmed": false
+    },
+    {
+      "title": "Portal Airdrop Begins as Ethereum Gaming Token Hits $425 Million Market Cap - Decrypt",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQd29pS0lGR1oxdEZnZmVqNzE2N1BhbUJhb2o2MHJ5V05OUEJ2UFRXaTg3WG9zU2lianJiY2plMndZRzBhbWFRMG41ZUtiYUJDcVVtbWlUTHU0WFdZVTk4TDBuMzNsajlpM3pmRlRHUE1EZWQybUhfVWd3d0JUd3RWbGlqUndqTkVSU1RKQlhn?oc=5",
+      "source": "news.google.com",
+      "published": "2024-02-29T08:00:00+00:00",
+      "description": "Portal Airdrop Begins as Ethereum Gaming Token Hits $425 Million Market Cap Decrypt",
+      "category": "yellow",
+      "category_tr": "Incelenmeli",
+      "reasons": [
+        "Ucretsiz katilim kosullari dogrulanmadi",
+        "Kampanya tarihi ve Turkiye uygunlugu kontrol edilmeli",
+        "Binance TR listeleme ve yatirma agi kontrol edilmeli"
+      ],
+      "status": "Dogrulanmamis haber",
+      "verified": false,
+      "free_confirmed": false,
+      "binance_tr_confirmed": false
+    },
+    {
+      "title": "PIXEL Debuts to $441M Market Cap as Ronin Gamers Get Airdrop Tokens - Decrypt",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5PVkRYSkRqalByaGhSekhKellvdFRPWllUeC1zZFFrXzFXNW9FclU2YTQ4MUd5UFJvTl9WUThqM0xhaGhURTJBWDRyVjJQcVd5anJkbHV6Sm1Mc0dLUE1VZ01CeUtnYkJoMmJ3N3A0YkN2RXI4?oc=5",
+      "source": "news.google.com",
+      "published": "2024-02-19T08:00:00+00:00",
+      "description": "PIXEL Debuts to $441M Market Cap as Ronin Gamers Get Airdrop Tokens Decrypt",
+      "category": "yellow",
+      "category_tr": "Incelenmeli",
+      "reasons": [
+        "Ucretsiz katilim kosullari dogrulanmadi",
+        "Kampanya tarihi ve Turkiye uygunlugu kontrol edilmeli",
+        "Binance TR listeleme ve yatirma agi kontrol edilmeli"
+      ],
+      "status": "Dogrulanmamis haber",
+      "verified": false,
+      "free_confirmed": false,
+      "binance_tr_confirmed": false
+    },
+    {
+      "title": "How to Make the Most of the 'Nifty Island' Play-to-Airdrop Campaign - Decrypt",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9XNDA1X1cyRDlERmNvc3VpRVdDeDgySFR2RTZtVUdSY2p1RndjdTBoUHdwdnZySGMzVDJVU0hWcExrM3BPTVUyX05WSXJIR0ZmZ3pKd0JrT3FVcTNzN3B6YldGMG9hemNQdkp3OFBUZUg4ejExMC1ONkRTZmF6ZzA?oc=5",
+      "source": "news.google.com",
+      "published": "2024-02-15T08:00:00+00:00",
+      "description": "How to Make the Most of the 'Nifty Island' Play-to-Airdrop Campaign Decrypt",
+      "category": "yellow",
+      "category_tr": "Incelenmeli",
+      "reasons": [
+        "Ucretsiz katilim kosullari dogrulanmadi",
+        "Kampanya tarihi ve Turkiye uygunlugu kontrol edilmeli",
+        "Binance TR listeleme ve yatirma agi kontrol edilmeli"
+      ],
+      "status": "Dogrulanmamis haber",
+      "verified": false,
+      "free_confirmed": false,
+      "binance_tr_confirmed": false
+    },
+    {
+      "title": "This Week in Crypto Games: ‘Pixels’ Airdrop Begins, ‘Shrapnel’ Kicks Off $100K Showdown - Decrypt",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVGZMTk5jbFNHNW8xZUFadzZSY05nTDR4VWRORU9scjdkU3VyemFCRHlpU0F1RTg1TjRmTkowbGhRcm9aV0MwVFlKQ0NDLWJaTExHb3oxWFYxWW16UFk2NDV5MW5iNjhidGd3QW5jei0xZ3QzcWdmRmFzMkFQRlU2Uw?oc=5",
+      "source": "news.google.com",
+      "published": "2024-02-10T08:00:00+00:00",
+      "description": "This Week in Crypto Games: ‘Pixels’ Airdrop Begins, ‘Shrapnel’ Kicks Off $100K Showdown Decrypt",
+      "category": "yellow",
+      "category_tr": "Incelenmeli",
+      "reasons": [
+        "Ucretsiz katilim kosullari dogrulanmadi",
+        "Kampanya tarihi ve Turkiye uygunlugu kontrol edilmeli",
+        "Binance TR listeleme ve yatirma agi kontrol edilmeli"
+      ],
+      "status": "Dogrulanmamis haber",
+      "verified": false,
+      "free_confirmed": false,
+      "binance_tr_confirmed": false
+    },
+    {
+      "title": "'Pixels' Airdrop Begins Ahead of Ronin Game's Token Launch - Decrypt",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ScUh5VVhONndoYzc0UVVPVGpLTnBicUE5WVlhVUNieW5MRVpXdnRwcVBpYnJsLUFpTUMtQXQ5cGoydW53VzdkcWROeTdfZDBUaUdLTVNHNjYyZEdCVzFlX2NPdndwckJGbzAweGtVNDRCREVWNzNLQkVaSQ?oc=5",
+      "source": "news.google.com",
+      "published": "2024-02-09T08:00:00+00:00",
+      "description": "'Pixels' Airdrop Begins Ahead of Ronin Game's Token Launch Decrypt",
+      "category": "yellow",
+      "category_tr": "Incelenmeli",
+      "reasons": [
+        "Ucretsiz katilim kosullari dogrulanmadi",
+        "Kampanya tarihi ve Turkiye uygunlugu kontrol edilmeli",
+        "Binance TR listeleme ve yatirma agi kontrol edilmeli"
+      ],
+      "status": "Dogrulanmamis haber",
+      "verified": false,
+      "free_confirmed": false,
+      "binance_tr_confirmed": false
+    },
+    {
+      "title": "‘Pixels’ Game Gives Out NFTs, Ronin Tokens Ahead of Airdrop - Decrypt",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTk5HSjRObXJtejlGT19Iamc0VHNZTlZyYzF6M0xibWM2RjBOQzhuRUpibnVNRUdyQkRDbkJrbU05YmdXNUJ2ZWpWN1B0bU9KWXFLNXJ2SG1PWHlUNXZ1dWl0ZTBmWkYwZ3pmUmJDd1dRNGx5d29LM1pfLWk0M2R2RUdXalphQQ?oc=5",
+      "source": "news.google.com",
+      "published": "2024-01-25T08:00:00+00:00",
+      "description": "‘Pixels’ Game Gives Out NFTs, Ronin Tokens Ahead of Airdrop Decrypt",
+      "category": "yellow",
+      "category_tr": "Incelenmeli",
+      "reasons": [
+        "Ucretsiz katilim kosullari dogrulanmadi",
+        "Kampanya tarihi ve Turkiye uygunlugu kontrol edilmeli",
+        "Binance TR listeleme ve yatirma agi kontrol edilmeli"
+      ],
+      "status": "Dogrulanmamis haber",
+      "verified": false,
+      "free_confirmed": false,
+      "binance_tr_confirmed": false
+    },
+    {
+      "title": "PIXEL Token Launch 'Very Close' as Pixels Game Sets Play-to-Airdrop End - Decrypt",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNd29ieDN4RWV3NW1FaU1YaDVzWTJOZndtWTFIdUFYLXhUbHhrem1HMlU3akU5eXhIUlVjWnItQVI3T19uUHh1ekNIajJKVXQxOFFzaEt4cFJlb3JVOC00WExWRk40Y25PZ3R5QXhQRUFCMmtuMjVJdXJFeDJ1QTNDRw?oc=5",
+      "source": "news.google.com",
+      "published": "2024-01-18T08:00:00+00:00",
+      "description": "PIXEL Token Launch 'Very Close' as Pixels Game Sets Play-to-Airdrop End Decrypt",
+      "category": "yellow",
+      "category_tr": "Incelenmeli",
+      "reasons": [
+        "Ucretsiz katilim kosullari dogrulanmadi",
+        "Kampanya tarihi ve Turkiye uygunlugu kontrol edilmeli",
+        "Binance TR listeleme ve yatirma agi kontrol edilmeli"
+      ],
+      "status": "Dogrulanmamis haber",
+      "verified": false,
+      "free_confirmed": false,
+      "binance_tr_confirmed": false
+    },
+    {
+      "title": "Saga Blockchain Launches ‘Play-to-Airdrop’ Game Tournaments—Here's How to Earn - Decrypt",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNa2FyVVdzVERYcThXZDJBLXloU1BYQVVITllvU1hfdW1kYThNUWI0WWVrTFBlR2xhVS1uMEh3eGVZcG4wN1dhMXY0ai0yT0R3X2lQSkJ0RXpFdWhySW44R0k5WmhvYnNIZ0dyaDNmUm1iUEdTTXNsTTZHcndoSGJSeU11alJYYmVnSi1TXzZ2ZDVxckRGa0oycXlqSQ?oc=5",
+      "source": "news.google.com",
+      "published": "2023-12-20T08:00:00+00:00",
+      "description": "Saga Blockchain Launches ‘Play-to-Airdrop’ Game Tournaments—Here's How to Earn Decrypt",
+      "category": "yellow",
+      "category_tr": "Incelenmeli",
+      "reasons": [
+        "Ucretsiz katilim kosullari dogrulanmadi",
+        "Kampanya tarihi ve Turkiye uygunlugu kontrol edilmeli",
+        "Binance TR listeleme ve yatirma agi kontrol edilmeli"
+      ],
+      "status": "Dogrulanmamis haber",
+      "verified": false,
+      "free_confirmed": false,
+      "binance_tr_confirmed": false
+    },
+    {
+      "title": "Instructions For Participating In Binance Airdrop - Binance",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBnMUdjN19mMGR6NkVoYUJnQXBsak1lYVdicEtGZ21aSktKVEdNRV8xMmM1OVpYWGZielhnclRvd0tTZ2ZiTlpiN1JyOC03djY1ckhudDdvZGxfdVhfUmJTeFVR?oc=5",
+      "source": "news.google.com",
+      "published": "2023-12-07T08:00:00+00:00",
+      "description": "Instructions For Participating In Binance Airdrop Binance",
+      "category": "yellow",
+      "category_tr": "Incelenmeli",
+      "reasons": [
+        "Ucretsiz katilim kosullari dogrulanmadi",
+        "Kampanya tarihi ve Turkiye uygunlugu kontrol edilmeli",
+        "Binance TR listeleme ve yatirma agi kontrol edilmeli"
+      ],
+      "status": "Dogrulanmamis haber",
+      "verified": false,
+      "free_confirmed": false,
+      "binance_tr_confirmed": false
+    },
+    {
+      "title": "Free Tokens for Everyone: A Comprehensive Guide to Crypto Airdrops - Coinpedia",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOTQ4a2tYSnZzSzZtVGkxOUl0NW5VVWVKX2xUQi1rQjdzaXl0RWI5akh5aWxyZjdsT00xYTFQUXo3WDFRNkV4eXZkRk5vdjNvWG1Yd2FxWnZqWmVZS0N6UGo3bzFZakhwU3h6bG45V092THhKTk8xSmVRcFNqdXRNTkJpdDNyS3VobE1mS2VSemZRYUxKRHdfcnF6bWpNaVYwMG9WXzY4d9IBrAFBVV95cUxOdFpIalVjRXdadjBmYm9PU0lWVUpSMGYxZjJKdmNGUE9zcldlZjJ0T3hlZG9tMlRWRkVjaEhNeDhxUmtXMi1BdWU5Q0pqMGNNNVFlWHlpemppZ0M5VG1tSXR1Q3VSNFd4SjJtZFVVNWdMZFU0VVM4Ykx3LVZtN3JieWpmRkkxa0JGY1NiTHg4S3VlUlJQZ2NkNjlYRUpfSmlyazRuSllzYlppYTV5?oc=5",
+      "source": "news.google.com",
+      "published": "2023-06-09T07:00:00+00:00",
+      "description": "Free Tokens for Everyone: A Comprehensive Guide to Crypto Airdrops Coinpedia",
+      "category": "yellow",
+      "category_tr": "Incelenmeli",
+      "reasons": [
+        "Ucretsiz katilim kosullari dogrulanmadi",
+        "Kampanya tarihi ve Turkiye uygunlugu kontrol edilmeli",
+        "Binance TR listeleme ve yatirma agi kontrol edilmeli"
+      ],
+      "status": "Dogrulanmamis haber",
+      "verified": false,
+      "free_confirmed": false,
+      "binance_tr_confirmed": false
+    },
+    {
+      "title": "Security PSA: Airdrop Phishing Campaign - Coinbase",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5vbG5lV1VfUG9XUWdocHprMS1CUm03cUJMUmdYRlhRUVpGRzJsX2I5aXZpdVNPc3pOUTdYN2hGTGpBbkpuSWJSOGFla3JhRFpZQWFuTVJXQm90dE9mNXdOSV8xNmY3eFNuYVI4czNuZURvMlluTFpF?oc=5",
+      "source": "news.google.com",
+      "published": "2021-10-25T07:00:00+00:00",
+      "description": "Security PSA: Airdrop Phishing Campaign Coinbase",
+      "category": "yellow",
+      "category_tr": "Incelenmeli",
+      "reasons": [
+        "Ucretsiz katilim kosullari dogrulanmadi",
+        "Kampanya tarihi ve Turkiye uygunlugu kontrol edilmeli",
+        "Binance TR listeleme ve yatirma agi kontrol edilmeli"
+      ],
+      "status": "Dogrulanmamis haber",
+      "verified": false,
+      "free_confirmed": false,
+      "binance_tr_confirmed": false
+    },
+    {
+      "title": "How to Execute an Airdrop Campaign For Your ICO - www.entrepreneur.com",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeDJnWkZpTnhxNEt5QzV4cVdEWnp2MTRpdjRZNFF2aGRSSldJSUlGVnFlQ0I4cTc0T24xY3JQZVpJNl9TaWlNZExoV0dIcDBZM1dONnUyVDZmM0JQNGltU1hYdC10cHVtOWhYLWk5S2dQb0Juck9PNGtmNHN0Qzh3eDhvaVU5bERneEFNamZZZDlPUGNDb3hDMm9hZUEtQQ?oc=5",
+      "source": "news.google.com",
+      "published": "2018-09-07T07:00:00+00:00",
+      "description": "How to Execute an Airdrop Campaign For Your ICO www.entrepreneur.com",
+      "category": "yellow",
+      "category_tr": "Incelenmeli",
+      "reasons": [
+        "Ucretsiz katilim kosullari dogrulanmadi",
+        "Kampanya tarihi ve Turkiye uygunlugu kontrol edilmeli",
+        "Binance TR listeleme ve yatirma agi kontrol edilmeli"
+      ],
+      "status": "Dogrulanmamis haber",
+      "verified": false,
+      "free_confirmed": false,
+      "binance_tr_confirmed": false
     }
   ]
 }
