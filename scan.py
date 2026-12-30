@@ -1,4 +1,4 @@
-dimport json
+import json
 import re
 import html
 import pathlib
