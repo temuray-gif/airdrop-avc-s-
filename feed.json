@@ -1,6 +1,6 @@
 {
   "version": "4.0",
-  "updated": "2026-12-31T07:40:28.064304+00:00",
+  "updated": "2026-12-31T13:26:01.306084+00:00",
   "summary": {
     "total": 45,
     "green": 0,
@@ -386,22 +386,6 @@
       "binance_tr_confirmed": false
     },
     {
-      "title": "About SOLV Exclusive Airdrop Campaign - OKX",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9PUkFDYXZQa0czWnl1bG9RS0ZqUHFfSnRjMlNBcEtBRVVVY29jMzRDQmxlcjVBRlpoVU82XzJYZk51czFvZWZrMzZJYXMzM0FoUGRMc1VYTmZjMVE3MEVZVWc0NmJoLWNfc1NOTkVHaw?oc=5",
-      "source": "news.google.com",
-      "published": "2025-01-21T08:00:00+00:00",
-      "description": "About SOLV Exclusive Airdrop Campaign OKX",
-      "category": "red",
-      "category_tr": "Uygun degil",
-      "reasons": [
-        "Haber 60 gunden eski; kampanya durumu bilinmiyor"
-      ],
-      "status": "Dogrulanmamis haber",
-      "verified": false,
-      "free_confirmed": false,
-      "binance_tr_confirmed": false
-    },
-    {
       "title": "Crypto airdrop: the best yield opportunities of the ZKsync Ignite campaign - Binance",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5pTTlCMFA4TVFwZlVzRGNWaVBHeENGOWhiYlpmMVR1SXRxTHUzUzJicTRqXzJ4YTNiUFFsYVVRbGt2RmdaWGIzRGZkNDI5RGtuRnU5blhzM2wyckhHbTFjVWpiYw?oc=5",
       "source": "news.google.com",
@@ -488,6 +472,22 @@
       "source": "news.google.com",
       "published": "2024-04-10T07:00:00+00:00",
       "description": "Satoshi Protocol: First CDP on Bitcoin Layer2, 500k OSHI Airdrop with Binance wallet and BEVM The Defiant",
+      "category": "red",
+      "category_tr": "Uygun degil",
+      "reasons": [
+        "Haber 60 gunden eski; kampanya durumu bilinmiyor"
+      ],
+      "status": "Dogrulanmamis haber",
+      "verified": false,
+      "free_confirmed": false,
+      "binance_tr_confirmed": false
+    },
+    {
+      "title": "Imaginary Ones’s Social Farming for $BUBBLE Airdrop - BitPinas",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9YTDIxekMyZkVZNjZtMjNiN0JQYjQ0UlVFampKcmJ3WU1vbzJEeG53R24zTDNVU0tYVjU3TmYtYjhnTFY5OURUd1hnaTZfaEhpd29uRjdYX0lhdmF4aU1Ra2hQM1ZLQjNrc0tfQmJVbEhPQktoOVlXNw?oc=5",
+      "source": "news.google.com",
+      "published": "2024-04-09T07:00:00+00:00",
+      "description": "Imaginary Ones’s Social Farming for $BUBBLE Airdrop BitPinas",
       "category": "red",
       "category_tr": "Uygun degil",
       "reasons": [
@@ -724,11 +724,11 @@
       "binance_tr_confirmed": false
     },
     {
-      "title": "How to Execute an Airdrop Campaign For Your ICO - www.entrepreneur.com",
+      "title": "How to Execute an Airdrop Campaign For Your ICO - entrepreneur.com",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeDJnWkZpTnhxNEt5QzV4cVdEWnp2MTRpdjRZNFF2aGRSSldJSUlGVnFlQ0I4cTc0T24xY3JQZVpJNl9TaWlNZExoV0dIcDBZM1dONnUyVDZmM0JQNGltU1hYdC10cHVtOWhYLWk5S2dQb0Juck9PNGtmNHN0Qzh3eDhvaVU5bERneEFNamZZZDlPUGNDb3hDMm9hZUEtQQ?oc=5",
       "source": "news.google.com",
       "published": "2018-09-07T07:00:00+00:00",
-      "description": "How to Execute an Airdrop Campaign For Your ICO www.entrepreneur.com",
+      "description": "How to Execute an Airdrop Campaign For Your ICO entrepreneur.com",
       "category": "red",
       "category_tr": "Uygun degil",
       "reasons": [
