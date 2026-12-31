@@ -1,12 +1,12 @@
 {
-  "version": "4.0",
-  "updated": "2026-12-31T13:26:01.306084+00:00",
+  "version": "5.0",
+  "updated": "2026-12-31T17:33:25.210260+00:00",
   "summary": {
     "total": 45,
     "green": 0,
-    "yellow": 1,
-    "red": 36,
-    "guide": 8
+    "yellow": 2,
+    "red": 38,
+    "guide": 5
   },
   "items": [
     {
@@ -18,10 +18,11 @@
       "category": "guide",
       "category_tr": "Genel rehber",
       "reasons": [
-        "Genel rehber: tek bir kampanya degil",
-        "Projeleri ayri ayri incele"
+        "Genel rehber; tek bir kampanya degil"
       ],
-      "status": "Dogrulanmamis haber",
+      "status": "Dogrulanmamis",
+      "official_url": null,
+      "official_page_readable": false,
       "verified": false,
       "free_confirmed": false,
       "binance_tr_confirmed": false
@@ -32,13 +33,16 @@
       "source": "news.google.com",
       "published": "2026-12-01T08:00:00+00:00",
       "description": "🚀 Best Crypto Airdrops December 2026 Bitcoin Foundation",
-      "category": "guide",
-      "category_tr": "Genel rehber",
+      "category": "yellow",
+      "category_tr": "Incelenmeli",
       "reasons": [
-        "Genel rehber: tek bir kampanya degil",
-        "Projeleri ayri ayri incele"
+        "Resmi kampanya baglantisi bulunmadi; manuel kontrol gerekli",
+        "Turkiye uygunlugu dogrulanmadi",
+        "Binance TR listelenmesi ve yatirma agi dogrulanmadi"
       ],
-      "status": "Dogrulanmamis haber",
+      "status": "Dogrulanmamis",
+      "official_url": null,
+      "official_page_readable": false,
       "verified": false,
       "free_confirmed": false,
       "binance_tr_confirmed": false
@@ -52,10 +56,11 @@
       "category": "guide",
       "category_tr": "Genel rehber",
       "reasons": [
-        "Genel rehber: tek bir kampanya degil",
-        "Projeleri ayri ayri incele"
+        "Genel rehber; tek bir kampanya degil"
       ],
-      "status": "Dogrulanmamis haber",
+      "status": "Dogrulanmamis",
+      "official_url": null,
+      "official_page_readable": false,
       "verified": false,
       "free_confirmed": false,
       "binance_tr_confirmed": false
@@ -69,11 +74,13 @@
       "category": "yellow",
       "category_tr": "Incelenmeli",
       "reasons": [
-        "Ucretsiz katilim dogrulanmadi",
-        "Turkiye uygunlugu kontrol edilmeli",
-        "Binance TR destegi ve yatirma agi kontrol edilmeli"
+        "Resmi kampanya baglantisi bulunmadi; manuel kontrol gerekli",
+        "Turkiye uygunlugu dogrulanmadi",
+        "Binance TR listelenmesi ve yatirma agi dogrulanmadi"
       ],
-      "status": "Dogrulanmamis haber",
+      "status": "Dogrulanmamis",
+      "official_url": null,
+      "official_page_readable": false,
       "verified": false,
       "free_confirmed": false,
       "binance_tr_confirmed": false
@@ -87,9 +94,11 @@
       "category": "red",
       "category_tr": "Uygun degil",
       "reasons": [
-        "Haber 60 gunden eski; kampanya durumu bilinmiyor"
+        "Haber 60 gunden eski; kampanya bitmis olabilir"
       ],
-      "status": "Dogrulanmamis haber",
+      "status": "Dogrulanmamis",
+      "official_url": null,
+      "official_page_readable": false,
       "verified": false,
       "free_confirmed": false,
       "binance_tr_confirmed": false
@@ -103,9 +112,11 @@
       "category": "red",
       "category_tr": "Uygun degil",
       "reasons": [
-        "Haber 60 gunden eski; kampanya durumu bilinmiyor"
+        "Haber 60 gunden eski; kampanya bitmis olabilir"
       ],
-      "status": "Dogrulanmamis haber",
+      "status": "Dogrulanmamis",
+      "official_url": null,
+      "official_page_readable": false,
       "verified": false,
       "free_confirmed": false,
       "binance_tr_confirmed": false
@@ -119,9 +130,11 @@
       "category": "red",
       "category_tr": "Uygun degil",
       "reasons": [
-        "Metinde sermaye veya riskli islem ifadesi bulundu; resmi kosullari kontrol et"
+        "Haber metninde para veya riskli islem ifadesi bulundu"
       ],
-      "status": "Dogrulanmamis haber",
+      "status": "Dogrulanmamis",
+      "official_url": null,
+      "official_page_readable": false,
       "verified": false,
       "free_confirmed": false,
       "binance_tr_confirmed": false
@@ -135,9 +148,11 @@
       "category": "red",
       "category_tr": "Uygun degil",
       "reasons": [
-        "Haber 60 gunden eski; kampanya durumu bilinmiyor"
+        "Haber 60 gunden eski; kampanya bitmis olabilir"
       ],
-      "status": "Dogrulanmamis haber",
+      "status": "Dogrulanmamis",
+      "official_url": null,
+      "official_page_readable": false,
       "verified": false,
       "free_confirmed": false,
       "binance_tr_confirmed": false
@@ -151,9 +166,11 @@
       "category": "red",
       "category_tr": "Uygun degil",
       "reasons": [
-        "Haber 60 gunden eski; kampanya durumu bilinmiyor"
+        "Haber 60 gunden eski; kampanya bitmis olabilir"
       ],
-      "status": "Dogrulanmamis haber",
+      "status": "Dogrulanmamis",
+      "official_url": null,
+      "official_page_readable": false,
       "verified": false,
       "free_confirmed": false,
       "binance_tr_confirmed": false
@@ -167,9 +184,11 @@
       "category": "red",
       "category_tr": "Uygun degil",
       "reasons": [
-        "Haber 60 gunden eski; kampanya durumu bilinmiyor"
+        "Haber 60 gunden eski; kampanya bitmis olabilir"
       ],
-      "status": "Dogrulanmamis haber",
+      "status": "Dogrulanmamis",
+      "official_url": null,
+      "official_page_readable": false,
       "verified": false,
       "free_confirmed": false,
       "binance_tr_confirmed": false
@@ -183,9 +202,11 @@
       "category": "red",
       "category_tr": "Uygun degil",
       "reasons": [
-        "Haber 60 gunden eski; kampanya durumu bilinmiyor"
+        "Haber 60 gunden eski; kampanya bitmis olabilir"
       ],
-      "status": "Dogrulanmamis haber",
+      "status": "Dogrulanmamis",
+      "official_url": null,
+      "official_page_readable": false,
       "verified": false,
       "free_confirmed": false,
       "binance_tr_confirmed": false
@@ -199,9 +220,11 @@
       "category": "red",
       "category_tr": "Uygun degil",
       "reasons": [
-        "Haber 60 gunden eski; kampanya durumu bilinmiyor"
+        "Haber 60 gunden eski; kampanya bitmis olabilir"
       ],
-      "status": "Dogrulanmamis haber",
+      "status": "Dogrulanmamis",
+      "official_url": null,
+      "official_page_readable": false,
       "verified": false,
       "free_confirmed": false,
       "binance_tr_confirmed": false
@@ -212,13 +235,14 @@
       "source": "news.google.com",
       "published": "2026-06-19T07:00:00+00:00",
       "description": "Top 11 Best Crypto Airdrops to Join in 2026 99Bitcoins",
-      "category": "guide",
-      "category_tr": "Genel rehber",
+      "category": "red",
+      "category_tr": "Uygun degil",
       "reasons": [
-        "Genel rehber: tek bir kampanya degil",
-        "Projeleri ayri ayri incele"
+        "Haber 60 gunden eski; kampanya bitmis olabilir"
       ],
-      "status": "Dogrulanmamis haber",
+      "status": "Dogrulanmamis",
+      "official_url": null,
+      "official_page_readable": false,
       "verified": false,
       "free_confirmed": false,
       "binance_tr_confirmed": false
@@ -232,9 +256,11 @@
       "category": "red",
       "category_tr": "Uygun degil",
       "reasons": [
-        "Haber 60 gunden eski; kampanya durumu bilinmiyor"
+        "Haber 60 gunden eski; kampanya bitmis olabilir"
       ],
-      "status": "Dogrulanmamis haber",
+      "status": "Dogrulanmamis",
+      "official_url": null,
+      "official_page_readable": false,
       "verified": false,
       "free_confirmed": false,
       "binance_tr_confirmed": false
@@ -248,9 +274,29 @@
       "category": "red",
       "category_tr": "Uygun degil",
       "reasons": [
-        "Haber 60 gunden eski; kampanya durumu bilinmiyor"
+        "Haber 60 gunden eski; kampanya bitmis olabilir"
       ],
-      "status": "Dogrulanmamis haber",
+      "status": "Dogrulanmamis",
+      "official_url": null,
+      "official_page_readable": false,
+      "verified": false,
+      "free_confirmed": false,
+      "binance_tr_confirmed": false
+    },
+    {
+      "title": "Top 10 Crypto Airdrop Websites to Earn Free Tokens in 2026 - Coinpaper",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE82Y0phMjJpVUVFME5kc2ExVUNzUGlKTEFlNXZ6enlTSWZlMi1zeTE1Z3oxbHVoR0R5ajlwMkJ6LXp0Q05VVU82ajkycW1xSVBpQmNXZnpUQ0s5QUZuUmlRNV9zNA?oc=5",
+      "source": "news.google.com",
+      "published": "2026-03-09T07:00:00+00:00",
+      "description": "Top 10 Crypto Airdrop Websites to Earn Free Tokens in 2026 Coinpaper",
+      "category": "red",
+      "category_tr": "Uygun degil",
+      "reasons": [
+        "Haber 60 gunden eski; kampanya bitmis olabilir"
+      ],
+      "status": "Dogrulanmamis",
+      "official_url": null,
+      "official_page_readable": false,
       "verified": false,
       "free_confirmed": false,
       "binance_tr_confirmed": false
@@ -264,9 +310,11 @@
       "category": "red",
       "category_tr": "Uygun degil",
       "reasons": [
-        "Haber 60 gunden eski; kampanya durumu bilinmiyor"
+        "Haber 60 gunden eski; kampanya bitmis olabilir"
       ],
-      "status": "Dogrulanmamis haber",
+      "status": "Dogrulanmamis",
+      "official_url": null,
+      "official_page_readable": false,
       "verified": false,
       "free_confirmed": false,
       "binance_tr_confirmed": false
@@ -280,10 +328,11 @@
       "category": "guide",
       "category_tr": "Genel rehber",
       "reasons": [
-        "Genel rehber: tek bir kampanya degil",
-        "Projeleri ayri ayri incele"
+        "Genel rehber; tek bir kampanya degil"
       ],
-      "status": "Dogrulanmamis haber",
+      "status": "Dogrulanmamis",
+      "official_url": null,
+      "official_page_readable": false,
       "verified": false,
       "free_confirmed": false,
       "binance_tr_confirmed": false
@@ -297,9 +346,11 @@
       "category": "red",
       "category_tr": "Uygun degil",
       "reasons": [
-        "Haber 60 gunden eski; kampanya durumu bilinmiyor"
+        "Haber 60 gunden eski; kampanya bitmis olabilir"
       ],
-      "status": "Dogrulanmamis haber",
+      "status": "Dogrulanmamis",
+      "official_url": null,
+      "official_page_readable": false,
       "verified": false,
       "free_confirmed": false,
       "binance_tr_confirmed": false
@@ -313,9 +364,11 @@
       "category": "red",
       "category_tr": "Uygun degil",
       "reasons": [
-        "Haber 60 gunden eski; kampanya durumu bilinmiyor"
+        "Haber 60 gunden eski; kampanya bitmis olabilir"
       ],
-      "status": "Dogrulanmamis haber",
+      "status": "Dogrulanmamis",
+      "official_url": null,
+      "official_page_readable": false,
       "verified": false,
       "free_confirmed": false,
       "binance_tr_confirmed": false
@@ -329,9 +382,11 @@
       "category": "red",
       "category_tr": "Uygun degil",
       "reasons": [
-        "Haber 60 gunden eski; kampanya durumu bilinmiyor"
+        "Haber 60 gunden eski; kampanya bitmis olabilir"
       ],
-      "status": "Dogrulanmamis haber",
+      "status": "Dogrulanmamis",
+      "official_url": null,
+      "official_page_readable": false,
       "verified": false,
       "free_confirmed": false,
       "binance_tr_confirmed": false
@@ -345,9 +400,11 @@
       "category": "red",
       "category_tr": "Uygun degil",
       "reasons": [
-        "Haber 60 gunden eski; kampanya durumu bilinmiyor"
+        "Haber 60 gunden eski; kampanya bitmis olabilir"
       ],
-      "status": "Dogrulanmamis haber",
+      "status": "Dogrulanmamis",
+      "official_url": null,
+      "official_page_readable": false,
       "verified": false,
       "free_confirmed": false,
       "binance_tr_confirmed": false
@@ -361,9 +418,11 @@
       "category": "red",
       "category_tr": "Uygun degil",
       "reasons": [
-        "Haber 60 gunden eski; kampanya durumu bilinmiyor"
+        "Haber 60 gunden eski; kampanya bitmis olabilir"
       ],
-      "status": "Dogrulanmamis haber",
+      "status": "Dogrulanmamis",
+      "official_url": null,
+      "official_page_readable": false,
       "verified": false,
       "free_confirmed": false,
       "binance_tr_confirmed": false
@@ -377,10 +436,11 @@
       "category": "guide",
       "category_tr": "Genel rehber",
       "reasons": [
-        "Genel rehber: tek bir kampanya degil",
-        "Projeleri ayri ayri incele"
+        "Genel rehber; tek bir kampanya degil"
       ],
-      "status": "Dogrulanmamis haber",
+      "status": "Dogrulanmamis",
+      "official_url": null,
+      "official_page_readable": false,
       "verified": false,
       "free_confirmed": false,
       "binance_tr_confirmed": false
@@ -394,9 +454,11 @@
       "category": "red",
       "category_tr": "Uygun degil",
       "reasons": [
-        "Haber 60 gunden eski; kampanya durumu bilinmiyor"
+        "Haber 60 gunden eski; kampanya bitmis olabilir"
       ],
-      "status": "Dogrulanmamis haber",
+      "status": "Dogrulanmamis",
+      "official_url": null,
+      "official_page_readable": false,
       "verified": false,
       "free_confirmed": false,
       "binance_tr_confirmed": false
@@ -407,13 +469,14 @@
       "source": "news.google.com",
       "published": "2024-09-20T07:00:00+00:00",
       "description": "Best Crypto Airdrops for 2024 Binance",
-      "category": "guide",
-      "category_tr": "Genel rehber",
+      "category": "red",
+      "category_tr": "Uygun degil",
       "reasons": [
-        "Genel rehber: tek bir kampanya degil",
-        "Projeleri ayri ayri incele"
+        "Haber 60 gunden eski; kampanya bitmis olabilir"
       ],
-      "status": "Dogrulanmamis haber",
+      "status": "Dogrulanmamis",
+      "official_url": null,
+      "official_page_readable": false,
       "verified": false,
       "free_confirmed": false,
       "binance_tr_confirmed": false
@@ -427,9 +490,11 @@
       "category": "red",
       "category_tr": "Uygun degil",
       "reasons": [
-        "Haber 60 gunden eski; kampanya durumu bilinmiyor"
+        "Haber 60 gunden eski; kampanya bitmis olabilir"
       ],
-      "status": "Dogrulanmamis haber",
+      "status": "Dogrulanmamis",
+      "official_url": null,
+      "official_page_readable": false,
       "verified": false,
       "free_confirmed": false,
       "binance_tr_confirmed": false
@@ -443,9 +508,11 @@
       "category": "red",
       "category_tr": "Uygun degil",
       "reasons": [
-        "Haber 60 gunden eski; kampanya durumu bilinmiyor"
+        "Haber 60 gunden eski; kampanya bitmis olabilir"
       ],
-      "status": "Dogrulanmamis haber",
+      "status": "Dogrulanmamis",
+      "official_url": null,
+      "official_page_readable": false,
       "verified": false,
       "free_confirmed": false,
       "binance_tr_confirmed": false
@@ -459,9 +526,11 @@
       "category": "red",
       "category_tr": "Uygun degil",
       "reasons": [
-        "Haber 60 gunden eski; kampanya durumu bilinmiyor"
+        "Haber 60 gunden eski; kampanya bitmis olabilir"
       ],
-      "status": "Dogrulanmamis haber",
+      "status": "Dogrulanmamis",
+      "official_url": null,
+      "official_page_readable": false,
       "verified": false,
       "free_confirmed": false,
       "binance_tr_confirmed": false
@@ -475,25 +544,11 @@
       "category": "red",
       "category_tr": "Uygun degil",
       "reasons": [
-        "Haber 60 gunden eski; kampanya durumu bilinmiyor"
+        "Haber 60 gunden eski; kampanya bitmis olabilir"
       ],
-      "status": "Dogrulanmamis haber",
-      "verified": false,
-      "free_confirmed": false,
-      "binance_tr_confirmed": false
-    },
-    {
-      "title": "Imaginary Ones’s Social Farming for $BUBBLE Airdrop - BitPinas",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9YTDIxekMyZkVZNjZtMjNiN0JQYjQ0UlVFampKcmJ3WU1vbzJEeG53R24zTDNVU0tYVjU3TmYtYjhnTFY5OURUd1hnaTZfaEhpd29uRjdYX0lhdmF4aU1Ra2hQM1ZLQjNrc0tfQmJVbEhPQktoOVlXNw?oc=5",
-      "source": "news.google.com",
-      "published": "2024-04-09T07:00:00+00:00",
-      "description": "Imaginary Ones’s Social Farming for $BUBBLE Airdrop BitPinas",
-      "category": "red",
-      "category_tr": "Uygun degil",
-      "reasons": [
-        "Haber 60 gunden eski; kampanya durumu bilinmiyor"
-      ],
-      "status": "Dogrulanmamis haber",
+      "status": "Dogrulanmamis",
+      "official_url": null,
+      "official_page_readable": false,
       "verified": false,
       "free_confirmed": false,
       "binance_tr_confirmed": false
@@ -507,9 +562,11 @@
       "category": "red",
       "category_tr": "Uygun degil",
       "reasons": [
-        "Haber 60 gunden eski; kampanya durumu bilinmiyor"
+        "Haber 60 gunden eski; kampanya bitmis olabilir"
       ],
-      "status": "Dogrulanmamis haber",
+      "status": "Dogrulanmamis",
+      "official_url": null,
+      "official_page_readable": false,
       "verified": false,
       "free_confirmed": false,
       "binance_tr_confirmed": false
@@ -523,9 +580,11 @@
       "category": "red",
       "category_tr": "Uygun degil",
       "reasons": [
-        "Haber 60 gunden eski; kampanya durumu bilinmiyor"
+        "Haber 60 gunden eski; kampanya bitmis olabilir"
       ],
-      "status": "Dogrulanmamis haber",
+      "status": "Dogrulanmamis",
+      "official_url": null,
+      "official_page_readable": false,
       "verified": false,
       "free_confirmed": false,
       "binance_tr_confirmed": false
@@ -539,9 +598,11 @@
       "category": "red",
       "category_tr": "Uygun degil",
       "reasons": [
-        "Haber 60 gunden eski; kampanya durumu bilinmiyor"
+        "Haber 60 gunden eski; kampanya bitmis olabilir"
       ],
-      "status": "Dogrulanmamis haber",
+      "status": "Dogrulanmamis",
+      "official_url": null,
+      "official_page_readable": false,
       "verified": false,
       "free_confirmed": false,
       "binance_tr_confirmed": false
@@ -555,10 +616,11 @@
       "category": "guide",
       "category_tr": "Genel rehber",
       "reasons": [
-        "Genel rehber: tek bir kampanya degil",
-        "Projeleri ayri ayri incele"
+        "Genel rehber; tek bir kampanya degil"
       ],
-      "status": "Dogrulanmamis haber",
+      "status": "Dogrulanmamis",
+      "official_url": null,
+      "official_page_readable": false,
       "verified": false,
       "free_confirmed": false,
       "binance_tr_confirmed": false
@@ -572,9 +634,11 @@
       "category": "red",
       "category_tr": "Uygun degil",
       "reasons": [
-        "Haber 60 gunden eski; kampanya durumu bilinmiyor"
+        "Haber 60 gunden eski; kampanya bitmis olabilir"
       ],
-      "status": "Dogrulanmamis haber",
+      "status": "Dogrulanmamis",
+      "official_url": null,
+      "official_page_readable": false,
       "verified": false,
       "free_confirmed": false,
       "binance_tr_confirmed": false
@@ -588,9 +652,11 @@
       "category": "red",
       "category_tr": "Uygun degil",
       "reasons": [
-        "Haber 60 gunden eski; kampanya durumu bilinmiyor"
+        "Haber 60 gunden eski; kampanya bitmis olabilir"
       ],
-      "status": "Dogrulanmamis haber",
+      "status": "Dogrulanmamis",
+      "official_url": null,
+      "official_page_readable": false,
       "verified": false,
       "free_confirmed": false,
       "binance_tr_confirmed": false
@@ -604,9 +670,11 @@
       "category": "red",
       "category_tr": "Uygun degil",
       "reasons": [
-        "Haber 60 gunden eski; kampanya durumu bilinmiyor"
+        "Haber 60 gunden eski; kampanya bitmis olabilir"
       ],
-      "status": "Dogrulanmamis haber",
+      "status": "Dogrulanmamis",
+      "official_url": null,
+      "official_page_readable": false,
       "verified": false,
       "free_confirmed": false,
       "binance_tr_confirmed": false
@@ -620,9 +688,11 @@
       "category": "red",
       "category_tr": "Uygun degil",
       "reasons": [
-        "Haber 60 gunden eski; kampanya durumu bilinmiyor"
+        "Haber 60 gunden eski; kampanya bitmis olabilir"
       ],
-      "status": "Dogrulanmamis haber",
+      "status": "Dogrulanmamis",
+      "official_url": null,
+      "official_page_readable": false,
       "verified": false,
       "free_confirmed": false,
       "binance_tr_confirmed": false
@@ -636,9 +706,11 @@
       "category": "red",
       "category_tr": "Uygun degil",
       "reasons": [
-        "Haber 60 gunden eski; kampanya durumu bilinmiyor"
+        "Haber 60 gunden eski; kampanya bitmis olabilir"
       ],
-      "status": "Dogrulanmamis haber",
+      "status": "Dogrulanmamis",
+      "official_url": null,
+      "official_page_readable": false,
       "verified": false,
       "free_confirmed": false,
       "binance_tr_confirmed": false
@@ -652,9 +724,11 @@
       "category": "red",
       "category_tr": "Uygun degil",
       "reasons": [
-        "Haber 60 gunden eski; kampanya durumu bilinmiyor"
+        "Haber 60 gunden eski; kampanya bitmis olabilir"
       ],
-      "status": "Dogrulanmamis haber",
+      "status": "Dogrulanmamis",
+      "official_url": null,
+      "official_page_readable": false,
       "verified": false,
       "free_confirmed": false,
       "binance_tr_confirmed": false
@@ -668,9 +742,11 @@
       "category": "red",
       "category_tr": "Uygun degil",
       "reasons": [
-        "Haber 60 gunden eski; kampanya durumu bilinmiyor"
+        "Haber 60 gunden eski; kampanya bitmis olabilir"
       ],
-      "status": "Dogrulanmamis haber",
+      "status": "Dogrulanmamis",
+      "official_url": null,
+      "official_page_readable": false,
       "verified": false,
       "free_confirmed": false,
       "binance_tr_confirmed": false
@@ -684,9 +760,11 @@
       "category": "red",
       "category_tr": "Uygun degil",
       "reasons": [
-        "Haber 60 gunden eski; kampanya durumu bilinmiyor"
+        "Haber 60 gunden eski; kampanya bitmis olabilir"
       ],
-      "status": "Dogrulanmamis haber",
+      "status": "Dogrulanmamis",
+      "official_url": null,
+      "official_page_readable": false,
       "verified": false,
       "free_confirmed": false,
       "binance_tr_confirmed": false
@@ -700,9 +778,11 @@
       "category": "red",
       "category_tr": "Uygun degil",
       "reasons": [
-        "Haber 60 gunden eski; kampanya durumu bilinmiyor"
+        "Haber 60 gunden eski; kampanya bitmis olabilir"
       ],
-      "status": "Dogrulanmamis haber",
+      "status": "Dogrulanmamis",
+      "official_url": null,
+      "official_page_readable": false,
       "verified": false,
       "free_confirmed": false,
       "binance_tr_confirmed": false
@@ -716,9 +796,11 @@
       "category": "red",
       "category_tr": "Uygun degil",
       "reasons": [
-        "Haber 60 gunden eski; kampanya durumu bilinmiyor"
+        "Haber 60 gunden eski; kampanya bitmis olabilir"
       ],
-      "status": "Dogrulanmamis haber",
+      "status": "Dogrulanmamis",
+      "official_url": null,
+      "official_page_readable": false,
       "verified": false,
       "free_confirmed": false,
       "binance_tr_confirmed": false
@@ -732,9 +814,11 @@
       "category": "red",
       "category_tr": "Uygun degil",
       "reasons": [
-        "Haber 60 gunden eski; kampanya durumu bilinmiyor"
+        "Haber 60 gunden eski; kampanya bitmis olabilir"
       ],
-      "status": "Dogrulanmamis haber",
+      "status": "Dogrulanmamis",
+      "official_url": null,
+      "official_page_readable": false,
       "verified": false,
       "free_confirmed": false,
       "binance_tr_confirmed": false
