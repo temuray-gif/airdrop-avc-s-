@@ -1,7 +1,6 @@
 {
   "feeds": [
-    "https://news.google.com/rss/search?q=crypto+airdrop+campaign&hl=en-US&gl=US&ceid=US:en",
-    "https://news.google.com/rss/search?q=site%3Abinance.tr+kampanya+%C3%B6d%C3%BCl&hl=tr&gl=TR&ceid=TR:tr",
-    "https://news.google.com/rss/search?q=free+web3+airdrop+tasks&hl=en-US&gl=US&ceid=US:en"
+    "https://news.google.com/rss/search?q=site%3Abinance.tr+%22kampanya%22+%22%C3%B6d%C3%BCl%22&hl=tr&gl=TR&ceid=TR:tr",
+    "https://news.google.com/rss/search?q=%22free+testnet%22+%22airdrop%22&hl=en-US&gl=US&ceid=US:en"
   ]
 }

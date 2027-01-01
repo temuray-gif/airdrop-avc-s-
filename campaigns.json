@@ -1,0 +1,28 @@
+{
+  "campaigns": [
+    {
+      "id": "binance-altin-cuma",
+      "name": "Binance TR Altın Cuma",
+      "official_url": "https://www.binance.tr/blog/Geli%C5%9Fmeler/a3dc95ab866f45c198a0e9ee3e9f53ec",
+      "channel": "binance_tr",
+      "network": "custodial",
+      "reward_type": "voucher",
+      "requires_funds": true,
+      "end_date": "2026-12-14",
+      "turkey_eligible": true,
+      "evidence": "Resmi duyuruda alim sarti ve bitis tarihi var."
+    },
+    {
+      "id": "bitget-agentic",
+      "name": "Bitget Agentic Account Airdrop",
+      "official_url": "https://www.bitget.com/campaigns/e8e673dd62b7422db16ae14ef086e690",
+      "channel": "other_exchange",
+      "network": "custodial",
+      "reward_type": "tokenized_stock",
+      "requires_funds": true,
+      "end_date": "2026-12-31",
+      "turkey_eligible": null,
+      "evidence": "Resmi sayfada en az 10 USDT aktarim ve islem sarti var."
+    }
+  ]
+}
