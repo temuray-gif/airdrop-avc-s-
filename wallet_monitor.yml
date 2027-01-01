@@ -1,0 +1,36 @@
+name: Wallet Monitor (read only)
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '37 */6 * * *'
+
+permissions:
+  contents: read
+
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      EVM_WALLET_ADDRESS: ${{ secrets.EVM_WALLET_ADDRESS }}
+      EVM_RPC_URL: https://ethereum-rpc.publicnode.com
+      EVM_NETWORK: Ethereum
+      EVM_SYMBOL: ETH
+      EVM_CHAIN_ID: '1'
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate configuration
+        shell: bash
+        run: |
+          if [ -z "$EVM_WALLET_ADDRESS" ]; then
+            echo 'EVM_WALLET_ADDRESS secret is missing'
+            exit 1
+          fi
+      - name: Check balance
+        run: python wallet_monitor.py
