@@ -1,1 +1,205 @@
-{"version":"7.0","updated":null,"rss_sources_ok":0,"campaigns":[],"unverified_news":[]}
+{
+  "version": "7.0",
+  "updated": "2027-01-01T01:30:10.846525+00:00",
+  "rss_sources_ok": 2,
+  "campaigns": [
+    {
+      "id": "binance-altin-cuma",
+      "name": "Binance TR Altın Cuma",
+      "official_url": "https://www.binance.tr/blog/Geli%C5%9Fmeler/a3dc95ab866f45c198a0e9ee3e9f53ec",
+      "channel": "binance_tr",
+      "network": "custodial",
+      "reward_type": "voucher",
+      "requires_funds": true,
+      "end_date": "2026-12-14",
+      "turkey_eligible": true,
+      "evidence": "Resmi duyuruda alim sarti ve bitis tarihi var.",
+      "status": "excluded",
+      "reasons": [
+        "Kampanya bitis tarihi gecti",
+        "Sermaye/alim/yatirma kosulu var"
+      ],
+      "source_type": "curated_official_reference"
+    },
+    {
+      "id": "bitget-agentic",
+      "name": "Bitget Agentic Account Airdrop",
+      "official_url": "https://www.bitget.com/campaigns/e8e673dd62b7422db16ae14ef086e690",
+      "channel": "other_exchange",
+      "network": "custodial",
+      "reward_type": "tokenized_stock",
+      "requires_funds": true,
+      "end_date": "2026-12-31",
+      "turkey_eligible": null,
+      "evidence": "Resmi sayfada en az 10 USDT aktarim ve islem sarti var.",
+      "status": "excluded",
+      "reasons": [
+        "Kampanya bitis tarihi gecti",
+        "Sermaye/alim/yatirma kosulu var"
+      ],
+      "source_type": "curated_official_reference"
+    }
+  ],
+  "unverified_news": [
+    {
+      "title": "Binance TR “Altın Cuma” Kampanyası - Binance TR",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRFlIWGJDdm01RTBsV3BsUW9UVmcwVUJWNWhVNkdjaDMyTG1xNTRHREpZM0x3Y2Q1S0JQRWc1QlVJRnlIbm5rTVVCRG96NWx2aXJlV3oyM002d1ZtLVc1RmxOSnFhQVRuVkJCRTVrMXRRdzdZZXYxVW01T2tWOU05NnlZb2s3Q1RxaTI0aHh6djJYeHBNdVE?oc=5",
+      "published": "2026-11-23T08:00:00+00:00",
+      "reason": "Kosullar bilinmiyor",
+      "status": "unverified",
+      "channel": "unknown",
+      "network": "unknown",
+      "source_type": "news"
+    },
+    {
+      "title": "Binance TR Yeni Kullanıcı Kampanyası - Binance TR",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVFlTRVBHMzlZOVozeTE2cXJwZzNWV05Ja0ZtTXZaMGpkTXdIbmdIbHhTY0VsQVgwazJMSms0aGFoUkhNX001YXFCRlJvV0lSOFM3VGcwR3p6STJnVlpvWGhVZGNjMlZXWmwyTkpEbnA1MmJPLWdKR2N3TWJ1b3hxUDRON3ZIX191VUJ3cDVtd3ZYOG5ELWVnQlZJMlI?oc=5",
+      "published": "2026-01-15T08:00:00+00:00",
+      "reason": "Kosullar bilinmiyor",
+      "status": "unverified",
+      "channel": "unknown",
+      "network": "unknown",
+      "source_type": "news"
+    },
+    {
+      "title": "Binance TR 1.000 $ Değerinde Ödül Havuzu: 50 Kişi 20$ FDUSD Kazanıyor! - Binance TR",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1Tdl80c1FNMDBQNFV1SkVxaENMY25qZDBMdHpiYlhCRHFfdHowZjlnQTI4Y3BwdW9hYXp4Mk1neU9rdFp4RGlEU1VFNE4ydEsxTFVRVk16T0xXUHBNaHBiank5QV9GYTNGSm1GaEVyN1dRTnM?oc=5",
+      "published": "2024-11-04T07:14:24+00:00",
+      "reason": "Kosullar bilinmiyor",
+      "status": "unverified",
+      "channel": "unknown",
+      "network": "unknown",
+      "source_type": "news"
+    },
+    {
+      "title": "ByNoGame Kampanyası - Binance TR",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5RdC1vRy15WUFXT1VGWHpGeUIwQVdfcnNZTGMxWU4tbmtockZnOUtjQW5wUHB2S1RyS1Zfc3FtOElOUlNjdHlKeWVmOU5XbG1WZkRrLWRCSmVZdm5aaDJlemlVOEJjUHFoaE04SUNLZzZUSnl1amU2cTFyRTFxdw?oc=5",
+      "published": "2026-09-16T07:00:00+00:00",
+      "reason": "Kosullar bilinmiyor",
+      "status": "unverified",
+      "channel": "unknown",
+      "network": "unknown",
+      "source_type": "news"
+    },
+    {
+      "title": "Bitmeyen Yaz Kampanyası - Binance TR",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZGZUUmVrcm9vSXJJTzc3WHhROGhrczJKVEx4eTRsYy00eGRiRkpDTExtbWthdUtYWGk0Y2pkOC05LW5QT2FwT0dwWEN5UTcwVzNKX192eDRxREhHYzJvYWl2MnhoUU1OelRtWG9QRGNjQ0N6aXhXQXhxNUZNS2RQenBXSQ?oc=5",
+      "published": "2026-08-24T07:00:00+00:00",
+      "reason": "Kosullar bilinmiyor",
+      "status": "unverified",
+      "channel": "unknown",
+      "network": "unknown",
+      "source_type": "news"
+    },
+    {
+      "title": "Gaming Istanbul Bilet Kampanyası - Binance TR",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQV1dsRDZQTy1kY083NGcxZVpHc0JlWFRjUTZWMDBZSWJYU3BCSDNSSFhOc3Ywek1MNHBDMjB1VWM3eEh6NDhYeVFJczF0OFYzc1dYQy1YckEtWi1qNjllQ21MRi1kWmo5NmI0VkQ4d19uYUZTZUJrdmVFVUFkOVJqYjMtTnpFczRHWlNnRFoyMA?oc=5",
+      "published": "2026-09-08T07:00:00+00:00",
+      "reason": "Kosullar bilinmiyor",
+      "status": "unverified",
+      "channel": "unknown",
+      "network": "unknown",
+      "source_type": "news"
+    },
+    {
+      "title": "Binance TR Sonbahar Kampanyası - Binance TR",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYlJ5NkhRVDI3LV9teU5CS0swOUpXSU0ycW13QTVhWVRMQy0tc1gzVkQ0eTNIMHgzRG5MV2VJU3NrLVFDRGhyTTdyRzBPanNFZzdmOEVEUFVRNUxNRWlrekxpUVMzQVNIaWdSZVRabVhCdkxFQm9OTGE5MFJUTVdaOThtcVdrV1ZPaDNFNg?oc=5",
+      "published": "2026-10-15T07:00:00+00:00",
+      "reason": "Kosullar bilinmiyor",
+      "status": "unverified",
+      "channel": "unknown",
+      "network": "unknown",
+      "source_type": "news"
+    },
+    {
+      "title": "Binance TR 2 Yaşında! Arkadaşlarınızı Bizimle Kutlamaya Davet Edin, 500.000 TRY Değerinde Ödül Havuzunu Paylaşın! - Binance TR",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZkhoYlhNVFQ0eW00bDdJVDFYdDlPMDQ4LUt6b0FyME1OMjR0djRhMkotbGFQaDNoNV9hT05ORENqYTBqT0ZFY0tIalVfWU5YLVo5SUtiSDBiZ1JZa1JFNHNfMkQ4UDA1cXJyaloxMmpHUHdLcERTMHFOeFl4T2FubVhB?oc=5",
+      "published": "2022-09-07T07:00:00+00:00",
+      "reason": "Kosullar bilinmiyor",
+      "status": "unverified",
+      "channel": "unknown",
+      "network": "unknown",
+      "source_type": "news"
+    },
+    {
+      "title": "Binance TR Cüzdanınızı İkiye Katlıyor! 500.000 $TRY Ödül Havuzundan Pay Kazanın! - Binance TR",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbDB4aHpxSXpza1NVZ18tb1JLX3RqUEEzTDlVZS1wX1VRNW9rOXg0dFNwVDBvOGsxdnRTZXcyLUtRcHBrTEZrbmxtbXFwSlQ4Tjc1c1NILUQyZDRCLVlrUnc3T18tenBEc2pRNUlxZmtXV01Kdml6M2xTUlJNQ1lZQTln?oc=5",
+      "published": "2022-10-13T07:00:00+00:00",
+      "reason": "Kosullar bilinmiyor",
+      "status": "unverified",
+      "channel": "unknown",
+      "network": "unknown",
+      "source_type": "news"
+    },
+    {
+      "title": "Groundbreaking Post-Quantum L1 Asentum Opens Incentivized Testnet and Airdrop Campaign September 17 - GlobeNewswire",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOSXJyd1RwM2ZQTWp5djM4c3ctYVk0cGpyd3NLVHdmMTl0X2xQZW5RdEpmYTlSNGZJa1UzNmI2MXBpRVhIVzQ2dEVZS0FUN0ZERWUzcG53X1dta0FEbFpER3lScVpYUDQ2XzJmQzRyZjB0S3loaE5WZXQ2dnEwX2Z6eVRQZFlVV3VOX2d2eHRlNk1oajZwV2dCN2FWUk85UFZwdDVpQnFvVnR3b3VJc1N6VWEybEx4ZFVLS3JsUVZoeHpweHgwTi1leERBRndaX3R6dzNCdW1FZkxXeC1vV28wZzkzdDU1VVdrZ2hIVEloR2ZKN2VzTWJHd2tlV3JVRnZX?oc=5",
+      "published": "2026-09-09T07:00:00+00:00",
+      "reason": "Kosullar bilinmiyor",
+      "status": "unverified",
+      "channel": "unknown",
+      "network": "unknown",
+      "source_type": "news"
+    },
+    {
+      "title": "How to Participate in the Inertia Airdrop: A Complete Guide - CoinMarketCap",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUFFyeGJaQmNnR29MOXV0Wm5yTi0zNWhseGlfRWJpUXUta05qdVBhVjFBZWNYY2drY2dLQ2JzUFhLUm9YUTg1TmhVRi1MWjJKZHdYZEpZNXFlSVdWc0pNZGV6SkpOLWxXT1lzenlJMjVTMDRLMUFfVVFEaDgyQ1BqWWJFTFBhYTJrME1YZVdJenZ0cUhseGZzWE53M0ZINUZqWmc?oc=5",
+      "published": "2025-04-05T07:00:00+00:00",
+      "reason": "Kosullar bilinmiyor",
+      "status": "unverified",
+      "channel": "unknown",
+      "network": "unknown",
+      "source_type": "news"
+    },
+    {
+      "title": "Qualify for the Scroll Airdrop Today! ( Potential $1-5k+ ) - Binance",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1LTkU1c0o0WWNIT2gzZVp4SGpyVWRGSDMxckJxUHhFT1owRm9vWTk4ODRTYks3bTBjdzMyNmdXSmJNQ3ZhTHNDX3ptSGtVcy10eGJTYU83TjE?oc=5",
+      "published": "2023-07-09T07:00:00+00:00",
+      "reason": "Kosullar bilinmiyor",
+      "status": "unverified",
+      "channel": "unknown",
+      "network": "unknown",
+      "source_type": "news"
+    },
+    {
+      "title": "Berachain Airdrop Guide | How To Use Berachain Faucet - Traders Union",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBvcC1HTTZiVnVjWEVKd3l2dFM5NVRla0ZseEVUZzFiSTBYM2RhdnZ6cWJmTldYV2V5NmxTT0YxbGFkcUNKVEdCMlVydWtVSjdqRWpfQUlrSzk4cGVVdVdNUFRzWEhKMUI1anV1ajNaRHVsVFk?oc=5",
+      "published": "2026-02-06T08:00:00+00:00",
+      "reason": "Genel rehber",
+      "status": "unverified",
+      "channel": "unknown",
+      "network": "unknown",
+      "source_type": "news"
+    },
+    {
+      "title": "Testnet Airdrops 2026: 5 Crypto Projects and Their Reward Potential - CoinGabbar",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNT1BLX19HYklmRll6MlBuUGpOZ1RnNGNlNEdUc3diLXFQZDg2UkZBZzM2RkV2LU1EWDAtS0ZLRDJpSE1BbmtVN0dnYlRPbWw2SXUxZkZISjNTT2RiWHRNUjQ0cnlySFRVbFFuTjg5cnF0ZjFCdWhrQWtWemJpQzR6aVg5VERUMDZUY1E?oc=5",
+      "published": "2026-09-07T07:00:00+00:00",
+      "reason": "Kosullar bilinmiyor",
+      "status": "unverified",
+      "channel": "unknown",
+      "network": "unknown",
+      "source_type": "news"
+    },
+    {
+      "title": "vibe/vibe Airdrop Guide: How to Qualify for the 5% Allocation - UseTheBitcoin",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5MS1NZYjgyTDc0YW95Zm1WYVJxUlhNWjlZQ3JDVzBCN1RJc0c1X2RPUExwUGltc3JFV1BwWUttbVZ5M2ZNWmVHOVBaYjNyUmNlcEZTb2U4OA?oc=5",
+      "published": "2026-09-21T07:00:00+00:00",
+      "reason": "Genel rehber",
+      "status": "unverified",
+      "channel": "unknown",
+      "network": "unknown",
+      "source_type": "news"
+    },
+    {
+      "title": "5 Crypto Airdrops Live to Explore in August 2026 - CoinGabbar",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1aUXl5RWx6YmhIZFdGRHJYc2ZIRUxHenJtYTBXN0VmajBNanVuTkRLSGk2eDM0Ny05ajY3NVFFMW1xYnVPUmhCdjZoQVN3aGdRVEJhTi1GUUx4T19YZDVxTEQ3aTV6X0FuWGtqeUlhdw?oc=5",
+      "published": "2026-08-14T07:00:00+00:00",
+      "reason": "Kosullar bilinmiyor",
+      "status": "unverified",
+      "channel": "unknown",
+      "network": "unknown",
+      "source_type": "news"
+    }
+  ]
+}
