@@ -54,4 +54,4 @@ def validate_config():
         )
     ):
         raise ValueError(
-            "Gecerli bir EVM_WALLET_ADDRESS tanimlanmali
+            "Gecerli bir EVM_WALLET_ADDRESS tanimlanmali"
