@@ -1,6 +1,6 @@
 {
   "version": "7.0",
-  "updated": "2027-01-01T19:14:59.776968+00:00",
+  "updated": "2027-01-02T01:28:46.135551+00:00",
   "rss_sources_ok": 2,
   "campaigns": [
     {
@@ -162,9 +162,29 @@
       "source_type": "news"
     },
     {
+      "title": "DogeOS Airdrop Guide: How to Join the Grand Heist - UseTheBitcoin",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9RVkw0VFd3UmFxTGpWTjZETXk0NkhVU3BXT0x5R1gwem5NRkdhODRwODhSSW9DUDdpdkVrSEZGUlBNbzlFeExYbUpvMVRRcUJuT1VZ?oc=5",
+      "published": "2026-10-11T07:00:00+00:00",
+      "reason": "Genel rehber",
+      "status": "unverified",
+      "channel": "unknown",
+      "network": "unknown",
+      "source_type": "news"
+    },
+    {
       "title": "Testnet Airdrops 2026: 5 Crypto Projects and Their Reward Potential - CoinGabbar",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNT1BLX19HYklmRll6MlBuUGpOZ1RnNGNlNEdUc3diLXFQZDg2UkZBZzM2RkV2LU1EWDAtS0ZLRDJpSE1BbmtVN0dnYlRPbWw2SXUxZkZISjNTT2RiWHRNUjQ0cnlySFRVbFFuTjg5cnF0ZjFCdWhrQWtWemJpQzR6aVg5VERUMDZUY1E?oc=5",
       "published": "2026-09-07T07:00:00+00:00",
+      "reason": "Kosullar bilinmiyor",
+      "status": "unverified",
+      "channel": "unknown",
+      "network": "unknown",
+      "source_type": "news"
+    },
+    {
+      "title": "5 Crypto Airdrops Live to Explore in August 2026 - CoinGabbar",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1aUXl5RWx6YmhIZFdGRHJYc2ZIRUxHenJtYTBXN0VmajBNanVuTkRLSGk2eDM0Ny05ajY3NVFFMW1xYnVPUmhCdjZoQVN3aGdRVEJhTi1GUUx4T19YZDVxTEQ3aTV6X0FuWGtqeUlhdw?oc=5",
+      "published": "2026-08-14T07:00:00+00:00",
       "reason": "Kosullar bilinmiyor",
       "status": "unverified",
       "channel": "unknown",
@@ -176,16 +196,6 @@
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5MS1NZYjgyTDc0YW95Zm1WYVJxUlhNWjlZQ3JDVzBCN1RJc0c1X2RPUExwUGltc3JFV1BwWUttbVZ5M2ZNWmVHOVBaYjNyUmNlcEZTb2U4OA?oc=5",
       "published": "2026-09-21T07:00:00+00:00",
       "reason": "Genel rehber",
-      "status": "unverified",
-      "channel": "unknown",
-      "network": "unknown",
-      "source_type": "news"
-    },
-    {
-      "title": "5 Crypto Airdrops Live to Explore in August 2026 - CoinGabbar",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1aUXl5RWx6YmhIZFdGRHJYc2ZIRUxHenJtYTBXN0VmajBNanVuTkRLSGk2eDM0Ny05ajY3NVFFMW1xYnVPUmhCdjZoQVN3aGdRVEJhTi1GUUx4T19YZDVxTEQ3aTV6X0FuWGtqeUlhdw?oc=5",
-      "published": "2026-08-14T07:00:00+00:00",
-      "reason": "Kosullar bilinmiyor",
       "status": "unverified",
       "channel": "unknown",
       "network": "unknown",
